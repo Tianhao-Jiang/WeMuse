@@ -1,0 +1,12 @@
+[
+  {"id":"deck_01","title":"石墨线条","item_ids":["outer_01","top_15","bottom_01","shoes_01"],"style_mix":{"urban_minimal":0.82,"quiet_luxury":0.18},"tags":["冷灰层次","直线","低光泽"],"scene":"commute"},
+  {"id":"deck_02","title":"酒红经过灯光","item_ids":["outer_08","onepiece_01","shoes_11"],"style_mix":{"avant_romantic":0.82,"urban_minimal":0.18},"tags":["斜裁缎面","落肩","一点亮面"],"scene":"party"},
+  {"id":"deck_03","title":"燕麦与烟驼","item_ids":["outer_02","onepiece_07","shoes_12"],"style_mix":{"quiet_luxury":0.80,"urban_minimal":0.20},"tags":["细针羊毛","暖中性色","绒面"],"scene":"date"},
+  {"id":"deck_04","title":"深棕收口","item_ids":["outer_21","top_23","bottom_06","shoes_20"],"style_mix":{"retro":0.80,"preppy":0.20},"tags":["灯芯绒","原色牛仔","漆皮扣带"],"scene":"weekend"},
+  {"id":"deck_05","title":"宽肩短摆","item_ids":["outer_11","top_19","bottom_06","shoes_09"],"style_mix":{"street":0.82,"athleisure":0.18},"tags":["落肩","厚底","钴蓝"],"scene":"concert"},
+  {"id":"deck_06","title":"束口和轻壳","item_ids":["outer_23","top_20","bottom_19","shoes_06"],"style_mix":{"athleisure":0.82,"utility":0.18},"tags":["轻壳","弹性","跑鞋"],"scene":"travel"},
+  {"id":"deck_07","title":"领尖与细褶","item_ids":["outer_19","top_06","bottom_12","shoes_02"],"style_mix":{"preppy":0.82,"retro":0.18},"tags":["条纹","羊毛细褶","便士鞋"],"scene":"campus"},
+  {"id":"deck_08","title":"苔色工具层","item_ids":["outer_06","top_09","bottom_20","shoes_23"],"style_mix":{"utility":0.80,"urban_minimal":0.20},"tags":["多袋","防泼水","粗齿底"],"scene":"travel"},
+  {"id":"deck_09","title":"硬皮与软缎","item_ids":["outer_13","top_16","bottom_15","shoes_17"],"style_mix":{"avant_romantic":0.54,"retro":0.30,"street":0.16},"tags":["短皮夹克","斜裁裙","长靴"],"scene":"concert"},
+  {"id":"deck_10","title":"瓷白留边","item_ids":["outer_10","top_05","bottom_05","shoes_04"],"style_mix":{"urban_minimal":0.48,"preppy":0.32,"quiet_luxury":0.20},"tags":["短外套","府绸","薄底鞋"],"scene":"commute"}
+]

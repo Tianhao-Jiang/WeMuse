@@ -1,0 +1,363 @@
+{
+  "styles": [
+    {
+      "key": "urban_minimal",
+      "label": "都市极简",
+      "label_en": "Urban Minimal",
+      "blurb": "用直线和同色深浅理清比例，留一个质地落差。",
+      "swatch": "#777B78"
+    },
+    {
+      "key": "avant_romantic",
+      "label": "先锋浪漫",
+      "label_en": "Avant Romantic",
+      "blurb": "让哑与亮、实与透的边界有进有退。",
+      "swatch": "#8B444B"
+    },
+    {
+      "key": "quiet_luxury",
+      "label": "静奢",
+      "label_en": "Quiet Luxury",
+      "blurb": "靠绒面、细针和合身肩线留下细节。",
+      "swatch": "#B3A58F"
+    },
+    {
+      "key": "retro",
+      "label": "复古",
+      "label_en": "Retro",
+      "blurb": "复用旧式领口与鞋楦，给下摆留现代余量。",
+      "swatch": "#936344"
+    },
+    {
+      "key": "street",
+      "label": "街头",
+      "label_en": "Street",
+      "blurb": "从落肩和裤脚堆量里找重心。",
+      "swatch": "#535F82"
+    },
+    {
+      "key": "athleisure",
+      "label": "运动休闲",
+      "label_en": "Athleisure",
+      "blurb": "用轻壳、弹性下装与干净鞋底收束线条。",
+      "swatch": "#879386"
+    },
+    {
+      "key": "preppy",
+      "label": "学院",
+      "label_en": "Preppy",
+      "blurb": "从衬衫、褶线和便士鞋中挑两件呼应。",
+      "swatch": "#796A78"
+    },
+    {
+      "key": "utility",
+      "label": "机能工装",
+      "label_en": "Utility",
+      "blurb": "让口袋、厚布和防护感服务移动。",
+      "swatch": "#6E7253"
+    }
+  ],
+  "scenes": [
+    {
+      "key": "commute",
+      "label": "通勤"
+    },
+    {
+      "key": "date",
+      "label": "约会"
+    },
+    {
+      "key": "concert",
+      "label": "演唱会"
+    },
+    {
+      "key": "interview",
+      "label": "面试"
+    },
+    {
+      "key": "weekend",
+      "label": "周末"
+    },
+    {
+      "key": "travel",
+      "label": "旅行"
+    },
+    {
+      "key": "party",
+      "label": "派对"
+    },
+    {
+      "key": "campus",
+      "label": "校园"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "verified",
+      "label": "已证实"
+    },
+    {
+      "key": "user_described",
+      "label": "用户描述"
+    },
+    {
+      "key": "image_inferred",
+      "label": "图片推测"
+    },
+    {
+      "key": "unknown",
+      "label": "未知"
+    }
+  ],
+  "tiers": [
+    {
+      "key": "safe",
+      "label": "稳妥"
+    },
+    {
+      "key": "personal",
+      "label": "个性"
+    },
+    {
+      "key": "breakthrough",
+      "label": "突破"
+    }
+  ],
+  "categories": [
+    {
+      "key": "outer",
+      "label": "外套"
+    },
+    {
+      "key": "top",
+      "label": "上装"
+    },
+    {
+      "key": "bottom",
+      "label": "下装"
+    },
+    {
+      "key": "onepiece",
+      "label": "连衣裙"
+    },
+    {
+      "key": "shoes",
+      "label": "鞋"
+    }
+  ],
+  "shapes": {
+    "outer": [
+      {
+        "key": "coat_long",
+        "label": "长大衣"
+      },
+      {
+        "key": "trench",
+        "label": "风衣"
+      },
+      {
+        "key": "blazer",
+        "label": "西装"
+      },
+      {
+        "key": "bomber",
+        "label": "飞行夹克"
+      },
+      {
+        "key": "leather_jacket",
+        "label": "皮夹克"
+      },
+      {
+        "key": "puffer",
+        "label": "羽绒外套"
+      },
+      {
+        "key": "denim_jacket",
+        "label": "牛仔夹克"
+      },
+      {
+        "key": "cardigan",
+        "label": "开衫"
+      },
+      {
+        "key": "shacket",
+        "label": "衬衫夹克"
+      }
+    ],
+    "top": [
+      {
+        "key": "tee",
+        "label": "短袖"
+      },
+      {
+        "key": "shirt",
+        "label": "衬衫"
+      },
+      {
+        "key": "knit_sweater",
+        "label": "针织衫"
+      },
+      {
+        "key": "turtleneck",
+        "label": "高领针织"
+      },
+      {
+        "key": "camisole",
+        "label": "吊带"
+      },
+      {
+        "key": "hoodie",
+        "label": "连帽卫衣"
+      },
+      {
+        "key": "blouse",
+        "label": "衬衣"
+      },
+      {
+        "key": "polo",
+        "label": "翻领上衣"
+      }
+    ],
+    "bottom": [
+      {
+        "key": "wide_trousers",
+        "label": "阔腿裤"
+      },
+      {
+        "key": "straight_jeans",
+        "label": "直筒牛仔裤"
+      },
+      {
+        "key": "slim_trousers",
+        "label": "窄脚裤"
+      },
+      {
+        "key": "pleated_skirt",
+        "label": "褶裙"
+      },
+      {
+        "key": "slip_skirt",
+        "label": "斜裁裙"
+      },
+      {
+        "key": "cargo_pants",
+        "label": "工装裤"
+      },
+      {
+        "key": "shorts",
+        "label": "短裤"
+      },
+      {
+        "key": "mini_skirt",
+        "label": "短裙"
+      }
+    ],
+    "onepiece": [
+      {
+        "key": "slip_dress",
+        "label": "吊带裙"
+      },
+      {
+        "key": "shirt_dress",
+        "label": "衬衫裙"
+      },
+      {
+        "key": "knit_dress",
+        "label": "针织裙"
+      }
+    ],
+    "shoes": [
+      {
+        "key": "loafers",
+        "label": "乐福鞋"
+      },
+      {
+        "key": "sneakers",
+        "label": "运动鞋"
+      },
+      {
+        "key": "chunky_sneakers",
+        "label": "厚底运动鞋"
+      },
+      {
+        "key": "ankle_boots",
+        "label": "短靴"
+      },
+      {
+        "key": "tall_boots",
+        "label": "长筒靴"
+      },
+      {
+        "key": "pumps",
+        "label": "浅口鞋"
+      },
+      {
+        "key": "mary_janes",
+        "label": "玛丽珍"
+      },
+      {
+        "key": "derby",
+        "label": "德比鞋"
+      }
+    ]
+  },
+  "textures": [
+    {
+      "key": "wool",
+      "label": "羊毛呢"
+    },
+    {
+      "key": "knit",
+      "label": "针织"
+    },
+    {
+      "key": "satin",
+      "label": "缎面"
+    },
+    {
+      "key": "denim",
+      "label": "牛仔"
+    },
+    {
+      "key": "leather",
+      "label": "皮革"
+    },
+    {
+      "key": "cotton",
+      "label": "棉布"
+    },
+    {
+      "key": "linen",
+      "label": "亚麻"
+    },
+    {
+      "key": "nylon",
+      "label": "尼龙"
+    },
+    {
+      "key": "tweed",
+      "label": "花呢"
+    },
+    {
+      "key": "corduroy",
+      "label": "灯芯绒"
+    },
+    {
+      "key": "sheer",
+      "label": "薄纱"
+    },
+    {
+      "key": "suede",
+      "label": "绒面"
+    },
+    {
+      "key": "jersey",
+      "label": "汗布"
+    }
+  ],
+  "check_statuses": [
+    "compatible",
+    "conditional_tension",
+    "hard_conflict"
+  ]
+}

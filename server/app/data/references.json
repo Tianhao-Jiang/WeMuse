@@ -1,0 +1,201 @@
+[
+  {
+    "id": "ref_01",
+    "title": "北欧通勤品牌风格 · 炭灰长线条",
+    "source_type": "brand",
+    "caption": "炭灰双面呢长大衣过膝，白府绸只露领口，墨黑阔腿裤落在乐福鞋面上，全身靠长度和直线说话。",
+    "image_url": "/refs/ref_01.jpg",
+    "palette": [
+      "#46484C",
+      "#F2EFE7",
+      "#232426",
+      "#D0CBC2",
+      "#060B07"
+    ],
+    "style_mix": {
+      "urban_minimal": 0.68,
+      "quiet_luxury": 0.22,
+      "preppy": 0.1
+    },
+    "detected_item_ids": [
+      "outer_01",
+      "top_05",
+      "bottom_02",
+      "shoes_01"
+    ]
+  },
+  {
+    "id": "ref_02",
+    "title": "2026 秋冬秀场 · 材质实验",
+    "source_type": "runway",
+    "caption": "雾银斜裁缎裙压在粗针开衫下面，一软一糙；厚底短靴把流动的裙摆钉在地上。",
+    "image_url": "/refs/ref_02.jpg",
+    "palette": [
+      "#4A4A4C",
+      "#B9B4AC",
+      "#232426",
+      "#2B2C28",
+      "#615E51"
+    ],
+    "style_mix": {
+      "avant_romantic": 0.66,
+      "urban_minimal": 0.22,
+      "street": 0.12
+    },
+    "detected_item_ids": [
+      "outer_24",
+      "onepiece_11",
+      "shoes_11"
+    ]
+  },
+  {
+    "id": "ref_03",
+    "title": "冬日羊绒品牌风格",
+    "source_type": "brand",
+    "caption": "烟驼大衣、奶油高领、米驼阔腿裤同一个色温，只拉开明度；栗棕乐福鞋收住脚下。",
+    "image_url": "/refs/ref_03.jpg",
+    "palette": [
+      "#A8896D",
+      "#ECE5D6",
+      "#503B36",
+      "#D5CEC3",
+      "#BBAF9D"
+    ],
+    "style_mix": {
+      "quiet_luxury": 0.7,
+      "urban_minimal": 0.22,
+      "preppy": 0.08
+    },
+    "detected_item_ids": [
+      "outer_02",
+      "top_26",
+      "bottom_03",
+      "shoes_02"
+    ]
+  },
+  {
+    "id": "ref_04",
+    "title": "周末街拍 · 灯芯绒和靛蓝",
+    "source_type": "street",
+    "caption": "咖啡棕灯芯绒和原色牛仔纹理各自清楚，海魂条纹在中间做分隔，德比鞋让整体不至于太随便。",
+    "image_url": "/refs/ref_04.jpg",
+    "palette": [
+      "#5C433A",
+      "#EFE9DC",
+      "#596D83",
+      "#5A3A2A",
+      "#887E6C"
+    ],
+    "style_mix": {
+      "retro": 0.66,
+      "preppy": 0.2,
+      "street": 0.14
+    },
+    "detected_item_ids": [
+      "outer_21",
+      "top_27",
+      "bottom_06",
+      "shoes_24"
+    ]
+  },
+  {
+    "id": "ref_05",
+    "title": "城市街拍 · 皮衣与工装",
+    "source_type": "street",
+    "caption": "哑光皮衣框住麻灰卫衣的帽子，橄榄工装裤留出宽松裤脚，白色厚底鞋负责把重心拉低。",
+    "image_url": "/refs/ref_05.jpg",
+    "palette": [
+      "#232426",
+      "#818184",
+      "#66674D",
+      "#E8DFCB",
+      "#C0C1BB"
+    ],
+    "style_mix": {
+      "street": 0.64,
+      "utility": 0.24,
+      "athleisure": 0.12
+    },
+    "detected_item_ids": [
+      "outer_14",
+      "top_19",
+      "bottom_20",
+      "shoes_08"
+    ]
+  },
+  {
+    "id": "ref_06",
+    "title": "城市训练品牌风格",
+    "source_type": "brand",
+    "caption": "青石灰轻壳与同色束口裤连成一块，白跑鞋压住低饱和；拉链半开就是通勤和训练之间的切换。",
+    "image_url": "/refs/ref_06.jpg",
+    "palette": [
+      "#657278",
+      "#F2EFE7",
+      "#AEA99F",
+      "#2B322F",
+      "#93938C"
+    ],
+    "style_mix": {
+      "athleisure": 0.66,
+      "utility": 0.22,
+      "urban_minimal": 0.12
+    },
+    "detected_item_ids": [
+      "outer_23",
+      "top_04",
+      "bottom_19",
+      "shoes_04"
+    ]
+  },
+  {
+    "id": "ref_07",
+    "title": "校园街拍 · 藏青与褶线",
+    "source_type": "street",
+    "caption": "藏青西装配白府绸，烟灰细褶裙停在膝上；白袜和漆皮玛丽珍给规矩的上半身留一点俏。",
+    "image_url": "/refs/ref_07.jpg",
+    "palette": [
+      "#24304F",
+      "#F2EFE7",
+      "#818184",
+      "#1C1C1E",
+      "#DCD7CC"
+    ],
+    "style_mix": {
+      "preppy": 0.68,
+      "retro": 0.2,
+      "quiet_luxury": 0.12
+    },
+    "detected_item_ids": [
+      "outer_25",
+      "top_05",
+      "bottom_12",
+      "shoes_25"
+    ]
+  },
+  {
+    "id": "ref_08",
+    "title": "演唱会舞台风格",
+    "source_type": "celebrity_style",
+    "caption": "亮面皮衣、网纱内搭、皮面短裙全是黑，只靠三种光泽分层；及膝长靴把比例拉长，背光下轮廓最清楚。",
+    "image_url": "/refs/ref_08.jpg",
+    "palette": [
+      "#232426",
+      "#1E1E20",
+      "#1A1A1B",
+      "#292924",
+      "#020708"
+    ],
+    "style_mix": {
+      "street": 0.5,
+      "avant_romantic": 0.4,
+      "retro": 0.1
+    },
+    "detected_item_ids": [
+      "outer_14",
+      "top_28",
+      "bottom_25",
+      "shoes_16"
+    ]
+  }
+]

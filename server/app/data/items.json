@@ -1,0 +1,7689 @@
+[
+  {
+    "id": "outer_01",
+    "name": "炭灰双面羊毛长大衣",
+    "name_en": "Charcoal Double-Face Wool Coat",
+    "category": "outer",
+    "color": {
+      "name": "炭灰",
+      "hex": "#46484C",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": "双面呢",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 5,
+    "formality": 4,
+    "styles": {
+      "urban_minimal": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "coat_long",
+      "texture": "wool",
+      "length": "long"
+    },
+    "tags": [
+      "羊毛",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "outer_02",
+    "name": "烟驼羊毛落肩长大衣",
+    "name_en": "Camel Dropped-Shoulder Wool Coat",
+    "category": "outer",
+    "color": {
+      "name": "烟驼",
+      "hex": "#A8896D",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "羊毛 90% / 锦纶 10%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "斜纹精纺呢",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 5,
+    "formality": 4,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "coat_long",
+      "texture": "wool",
+      "length": "long"
+    },
+    "tags": [
+      "羊毛",
+      "色:驼"
+    ]
+  },
+  {
+    "id": "outer_03",
+    "name": "酒红羊毛茧形长大衣",
+    "name_en": "Wine Cocoon Wool Coat",
+    "category": "outer",
+    "color": {
+      "name": "酒红",
+      "hex": "#70343D",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "oversized",
+    "materials": {
+      "composition": {
+        "value": "羊毛 90% / 锦纶 10%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "斜纹精纺呢",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 5,
+    "formality": 3,
+    "styles": {
+      "avant_romantic": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "coat_long",
+      "texture": "wool",
+      "length": "long"
+    },
+    "tags": [
+      "羊毛",
+      "色:红"
+    ]
+  },
+  {
+    "id": "outer_04",
+    "name": "藏青羊毛收腰大衣",
+    "name_en": "Navy Fitted Wool Coat",
+    "category": "outer",
+    "color": {
+      "name": "藏青",
+      "hex": "#30394C",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "fitted",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": "斜纹精纺呢",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 5,
+    "formality": 5,
+    "styles": {
+      "urban_minimal": 0.98,
+      "preppy": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "coat_long",
+      "texture": "wool",
+      "length": "long"
+    },
+    "tags": [
+      "羊毛",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "outer_05",
+    "name": "石褐棉斜纹风衣",
+    "name_en": "Stone Cotton Twill Trench",
+    "category": "outer",
+    "color": {
+      "name": "石褐",
+      "hex": "#82776C",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "棉斜纹",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "urban_minimal": 0.98,
+      "utility": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "trench",
+      "texture": "cotton",
+      "length": "long"
+    },
+    "tags": [
+      "棉",
+      "色:棕"
+    ]
+  },
+  {
+    "id": "outer_06",
+    "name": "橄榄绿防泼水长风衣",
+    "name_en": "Olive Nylon Trench",
+    "category": "outer",
+    "color": {
+      "name": "橄榄绿",
+      "hex": "#66674D",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "锦纶 92% / 氨纶 8%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "防泼水高密平纹",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "utility": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "trench",
+      "texture": "nylon",
+      "length": "long"
+    },
+    "tags": [
+      "尼龙",
+      "色:绿",
+      "防泼水"
+    ]
+  },
+  {
+    "id": "outer_07",
+    "name": "墨黑羊毛修身单扣西装",
+    "name_en": "Black Single-Button Wool Blazer",
+    "category": "outer",
+    "color": {
+      "name": "墨黑",
+      "hex": "#232426",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "fitted",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": "斜纹精纺呢",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 5,
+    "styles": {
+      "urban_minimal": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "blazer",
+      "texture": "wool",
+      "length": "regular"
+    },
+    "tags": [
+      "羊毛",
+      "色:黑"
+    ]
+  },
+  {
+    "id": "outer_08",
+    "name": "炭灰落肩双排扣西装",
+    "name_en": "Charcoal Dropped-Shoulder Blazer",
+    "category": "outer",
+    "color": {
+      "name": "炭灰",
+      "hex": "#46484C",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "oversized",
+    "materials": {
+      "composition": {
+        "value": "羊毛 90% / 锦纶 10%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "urban_minimal": 0.98,
+      "avant_romantic": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "blazer",
+      "texture": "wool",
+      "length": "regular"
+    },
+    "tags": [
+      "羊毛",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "outer_09",
+    "name": "燕麦亚麻单排扣西装",
+    "name_en": "Oat Linen Blazer",
+    "category": "outer",
+    "color": {
+      "name": "燕麦",
+      "hex": "#C5B49D",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "亚麻 62% / 棉 38%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 2,
+    "formality": 4,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "blazer",
+      "texture": "linen",
+      "length": "regular"
+    },
+    "tags": [
+      "亚麻",
+      "色:米"
+    ]
+  },
+  {
+    "id": "outer_10",
+    "name": "瓷白细纹花呢短西装",
+    "name_en": "Porcelain Tweed Cropped Blazer",
+    "category": "outer",
+    "color": {
+      "name": "瓷白",
+      "hex": "#F2EFE7",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "cropped",
+    "materials": {
+      "composition": {
+        "value": "羊毛 64% / 棉 36%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "花式粗纺",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "stiff",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "preppy": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "blazer",
+      "texture": "tweed",
+      "length": "cropped"
+    },
+    "tags": [
+      "花呢",
+      "色:白"
+    ]
+  },
+  {
+    "id": "outer_11",
+    "name": "灰紫哑光尼龙飞行夹克",
+    "name_en": "Muted Violet Nylon Bomber",
+    "category": "outer",
+    "color": {
+      "name": "灰紫",
+      "hex": "#81738A",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "锦纶 92% / 氨纶 8%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "高密平纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 2,
+    "styles": {
+      "street": 0.98,
+      "avant_romantic": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "bomber",
+      "texture": "nylon",
+      "length": "regular"
+    },
+    "tags": [
+      "尼龙",
+      "色:紫",
+      "哑光"
+    ]
+  },
+  {
+    "id": "outer_12",
+    "name": "藏青短领飞行夹克",
+    "name_en": "Navy Nylon Bomber",
+    "category": "outer",
+    "color": {
+      "name": "藏青",
+      "hex": "#30394C",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "cropped",
+    "materials": {
+      "composition": {
+        "value": "锦纶 92% / 氨纶 8%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "高密平纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "athleisure": 0.98,
+      "street": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "bomber",
+      "texture": "nylon",
+      "length": "cropped"
+    },
+    "tags": [
+      "尼龙",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "outer_13",
+    "name": "深栗棕短款皮夹克",
+    "name_en": "Chestnut Cropped Leather Jacket",
+    "category": "outer",
+    "color": {
+      "name": "深栗棕",
+      "hex": "#503B36",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "cropped",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "retro": 0.98,
+      "avant_romantic": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "leather_jacket",
+      "texture": "leather",
+      "length": "cropped"
+    },
+    "tags": [
+      "皮革",
+      "色:棕"
+    ]
+  },
+  {
+    "id": "outer_14",
+    "name": "墨黑哑光翻领皮夹克",
+    "name_en": "Black Matte Leather Jacket",
+    "category": "outer",
+    "color": {
+      "name": "墨黑",
+      "hex": "#232426",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "avant_romantic": 0.98,
+      "street": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "leather_jacket",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:黑",
+      "哑光"
+    ]
+  },
+  {
+    "id": "outer_15",
+    "name": "墨黑绗线高领羽绒外套",
+    "name_en": "Black Quilted Puffer",
+    "category": "outer",
+    "color": {
+      "name": "墨黑",
+      "hex": "#232426",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "锦纶外层 / 鸭绒填充",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "防泼水高密平纹",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 5,
+    "formality": 3,
+    "styles": {
+      "athleisure": 0.98,
+      "utility": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "puffer",
+      "texture": "nylon",
+      "length": "regular"
+    },
+    "tags": [
+      "尼龙",
+      "色:黑",
+      "防泼水"
+    ]
+  },
+  {
+    "id": "outer_16",
+    "name": "苔绿方格短羽绒外套",
+    "name_en": "Moss Cropped Puffer",
+    "category": "outer",
+    "color": {
+      "name": "苔绿",
+      "hex": "#697459",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "cropped",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": "防泼水高密平纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 5,
+    "formality": 3,
+    "styles": {
+      "utility": 0.98,
+      "athleisure": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "puffer",
+      "texture": "nylon",
+      "length": "cropped"
+    },
+    "tags": [
+      "尼龙",
+      "色:绿",
+      "防泼水"
+    ]
+  },
+  {
+    "id": "outer_17",
+    "name": "雾靛蓝水洗牛仔夹克",
+    "name_en": "Indigo Wash Denim Jacket",
+    "category": "outer",
+    "color": {
+      "name": "雾靛蓝",
+      "hex": "#596D83",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "棉 98% / 氨纶 2%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "靛蓝三上一下斜纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "stiff",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 2,
+    "styles": {
+      "street": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "denim_jacket",
+      "texture": "denim",
+      "length": "regular"
+    },
+    "tags": [
+      "牛仔",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "outer_18",
+    "name": "青石灰短款牛仔夹克",
+    "name_en": "Slate Cropped Denim Jacket",
+    "category": "outer",
+    "color": {
+      "name": "青石灰",
+      "hex": "#657278",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "cropped",
+    "materials": {
+      "composition": {
+        "value": "棉 98% / 氨纶 2%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "靛蓝三上一下斜纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 2,
+    "styles": {
+      "street": 0.98,
+      "utility": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "denim_jacket",
+      "texture": "denim",
+      "length": "cropped"
+    },
+    "tags": [
+      "牛仔",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "outer_19",
+    "name": "奶油白粗针麻花开衫",
+    "name_en": "Cream Cable-Knit Cardigan",
+    "category": "outer",
+    "color": {
+      "name": "奶油白",
+      "hex": "#E8DFCB",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "羊毛 85% / 锦纶 15%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "粗针绞花",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "preppy": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "cardigan",
+      "texture": "knit",
+      "length": "regular"
+    },
+    "tags": [
+      "针织",
+      "色:白",
+      "厚针织"
+    ]
+  },
+  {
+    "id": "outer_20",
+    "name": "苔绿罗纹落肩开衫",
+    "name_en": "Moss Ribbed Cardigan",
+    "category": "outer",
+    "color": {
+      "name": "苔绿",
+      "hex": "#697459",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": "细针单面罗纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "retro": 0.98,
+      "preppy": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "cardigan",
+      "texture": "knit",
+      "length": "regular"
+    },
+    "tags": [
+      "针织",
+      "色:绿"
+    ]
+  },
+  {
+    "id": "outer_21",
+    "name": "咖啡棕灯芯绒工装衬衫夹克",
+    "name_en": "Coffee Corduroy Shacket",
+    "category": "outer",
+    "color": {
+      "name": "咖啡棕",
+      "hex": "#5C433A",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "棉 98% / 氨纶 2%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "八条灯芯绒",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "drape": {
+        "value": "stiff",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "utility": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "shacket",
+      "texture": "corduroy",
+      "length": "regular"
+    },
+    "tags": [
+      "灯芯绒",
+      "色:棕"
+    ]
+  },
+  {
+    "id": "outer_22",
+    "name": "蘑菇褐羊毛翻领衬衫外套",
+    "name_en": "Mushroom Wool Shacket",
+    "category": "outer",
+    "color": {
+      "name": "蘑菇褐",
+      "hex": "#9C8D81",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "羊毛 90% / 锦纶 10%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "斜纹精纺呢",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 5,
+    "formality": 3,
+    "styles": {
+      "utility": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "shacket",
+      "texture": "wool",
+      "length": "regular"
+    },
+    "tags": [
+      "羊毛",
+      "色:棕"
+    ]
+  },
+  {
+    "id": "outer_23",
+    "name": "青石灰连帽轻壳外套",
+    "name_en": "Slate Lightweight Nylon Shell",
+    "category": "outer",
+    "color": {
+      "name": "青石灰",
+      "hex": "#657278",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 2,
+    "formality": 2,
+    "styles": {
+      "athleisure": 0.98,
+      "utility": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "shacket",
+      "texture": "nylon",
+      "length": "regular"
+    },
+    "tags": [
+      "尼龙",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "top_01",
+    "name": "瓷白精梳棉圆领短袖",
+    "name_en": "Porcelain Combed Cotton Tee",
+    "category": "top",
+    "color": {
+      "name": "瓷白",
+      "hex": "#F2EFE7",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "精梳棉平针",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 1,
+    "formality": 3,
+    "styles": {
+      "urban_minimal": 0.98,
+      "athleisure": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "tee",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:白"
+    ]
+  },
+  {
+    "id": "top_02",
+    "name": "墨黑重磅棉落肩短袖",
+    "name_en": "Black Heavy Cotton Tee",
+    "category": "top",
+    "color": {
+      "name": "墨黑",
+      "hex": "#232426",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "oversized",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "高密针织棉",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 2,
+    "formality": 2,
+    "styles": {
+      "street": 0.98,
+      "utility": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "tee",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:黑"
+    ]
+  },
+  {
+    "id": "top_03",
+    "name": "钴蓝罗纹短袖上衣",
+    "name_en": "Cobalt Ribbed Jersey Tee",
+    "category": "top",
+    "color": {
+      "name": "钴蓝",
+      "hex": "#344F95",
+      "family": "bright"
+    },
+    "pattern": "solid",
+    "silhouette": "fitted",
+    "materials": {
+      "composition": {
+        "value": "棉 95% / 氨纶 5%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 1,
+    "formality": 2,
+    "styles": {
+      "avant_romantic": 0.98,
+      "street": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "tee",
+      "texture": "jersey",
+      "length": "regular"
+    },
+    "tags": [
+      "汗布",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "top_04",
+    "name": "青石灰平纹圆领短袖",
+    "name_en": "Slate Jersey Crewneck Tee",
+    "category": "top",
+    "color": {
+      "name": "青石灰",
+      "hex": "#657278",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "棉 95% / 氨纶 5%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "棉单面汗布",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 2,
+    "formality": 2,
+    "styles": {
+      "athleisure": 0.98,
+      "utility": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "tee",
+      "texture": "jersey",
+      "length": "regular"
+    },
+    "tags": [
+      "汗布",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "top_05",
+    "name": "瓷白府绸尖领衬衫",
+    "name_en": "Porcelain Poplin Shirt",
+    "category": "top",
+    "color": {
+      "name": "瓷白",
+      "hex": "#F2EFE7",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "高密府绸",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 3,
+    "formality": 5,
+    "styles": {
+      "urban_minimal": 0.98,
+      "preppy": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "shirt",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:白"
+    ]
+  },
+  {
+    "id": "top_06",
+    "name": "冰岩蓝细条纹衬衫",
+    "name_en": "Ice Blue Pinstripe Shirt",
+    "category": "top",
+    "color": {
+      "name": "冰岩蓝",
+      "hex": "#ADBFC9",
+      "family": "cool"
+    },
+    "pattern": "stripe",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "棉斜纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "preppy": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "shirt",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "top_07",
+    "name": "烟灰棉斜纹立领衬衫",
+    "name_en": "Smoke Cotton Stand Collar Shirt",
+    "category": "top",
+    "color": {
+      "name": "烟灰",
+      "hex": "#818184",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "棉斜纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "urban_minimal": 0.98,
+      "utility": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "shirt",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "top_08",
+    "name": "燕麦亚麻宽领衬衫",
+    "name_en": "Oat Linen Open Collar Shirt",
+    "category": "top",
+    "color": {
+      "name": "燕麦",
+      "hex": "#C5B49D",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "亚麻 62% / 棉 38%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 2,
+    "formality": 3,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "shirt",
+      "texture": "linen",
+      "length": "regular"
+    },
+    "tags": [
+      "亚麻",
+      "色:米"
+    ]
+  },
+  {
+    "id": "top_09",
+    "name": "苔绿双袋棉斜纹衬衫",
+    "name_en": "Moss Cotton Pocket Shirt",
+    "category": "top",
+    "color": {
+      "name": "苔绿",
+      "hex": "#697459",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 3,
+    "formality": 3,
+    "styles": {
+      "utility": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "shirt",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:绿"
+    ]
+  },
+  {
+    "id": "top_10",
+    "name": "深栗棕羊绒圆领针织",
+    "name_en": "Chestnut Cashmere Crewneck",
+    "category": "top",
+    "color": {
+      "name": "深栗棕",
+      "hex": "#503B36",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "羊绒 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "细针羊绒平针",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "knit_sweater",
+      "texture": "knit",
+      "length": "regular"
+    },
+    "tags": [
+      "针织",
+      "色:棕",
+      "羊绒"
+    ]
+  },
+  {
+    "id": "top_11",
+    "name": "奶油白粗针绞花毛衣",
+    "name_en": "Cream Heavy Cable-Knit Sweater",
+    "category": "top",
+    "color": {
+      "name": "奶油白",
+      "hex": "#E8DFCB",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "羊毛 85% / 锦纶 15%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "粗针绞花",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 5,
+    "formality": 3,
+    "styles": {
+      "preppy": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "knit_sweater",
+      "texture": "knit",
+      "length": "regular"
+    },
+    "tags": [
+      "针织",
+      "色:白",
+      "厚针织"
+    ]
+  },
+  {
+    "id": "top_12",
+    "name": "燕麦宽罗纹羊毛毛衣",
+    "name_en": "Oat Chunky Rib Wool Sweater",
+    "category": "top",
+    "color": {
+      "name": "燕麦",
+      "hex": "#C5B49D",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "oversized",
+    "materials": {
+      "composition": {
+        "value": "羊毛 85% / 锦纶 15%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "粗针罗纹",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 5,
+    "formality": 3,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "knit_sweater",
+      "texture": "knit",
+      "length": "regular"
+    },
+    "tags": [
+      "针织",
+      "色:米",
+      "厚针织",
+      "羊毛"
+    ]
+  },
+  {
+    "id": "top_13",
+    "name": "灰紫细针V领羊毛衫",
+    "name_en": "Violet Fine-Gauge V-Neck",
+    "category": "top",
+    "color": {
+      "name": "灰紫",
+      "hex": "#81738A",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "羊毛 85% / 锦纶 15%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "细针单面罗纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "avant_romantic": 0.98,
+      "preppy": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "knit_sweater",
+      "texture": "knit",
+      "length": "regular"
+    },
+    "tags": [
+      "针织",
+      "色:紫",
+      "羊毛"
+    ]
+  },
+  {
+    "id": "top_14",
+    "name": "墨黑轻薄美利奴高领",
+    "name_en": "Black Fine Merino Turtleneck",
+    "category": "top",
+    "color": {
+      "name": "墨黑",
+      "hex": "#232426",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "fitted",
+    "materials": {
+      "composition": {
+        "value": "美利奴羊毛 100%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "细针单面罗纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "urban_minimal": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "turtleneck",
+      "texture": "knit",
+      "length": "regular"
+    },
+    "tags": [
+      "针织",
+      "色:黑",
+      "羊毛"
+    ]
+  },
+  {
+    "id": "top_15",
+    "name": "烟灰罗纹半高领针织",
+    "name_en": "Smoke Ribbed Mock Neck",
+    "category": "top",
+    "color": {
+      "name": "烟灰",
+      "hex": "#818184",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "羊毛 85% / 锦纶 15%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "细针单面罗纹",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "urban_minimal": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "turtleneck",
+      "texture": "knit",
+      "length": "regular"
+    },
+    "tags": [
+      "针织",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "top_16",
+    "name": "酒红细针羊毛高领",
+    "name_en": "Wine Fine Wool Turtleneck",
+    "category": "top",
+    "color": {
+      "name": "酒红",
+      "hex": "#70343D",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "fitted",
+    "materials": {
+      "composition": {
+        "value": "羊毛 85% / 锦纶 15%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "细针单面罗纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "avant_romantic": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "turtleneck",
+      "texture": "knit",
+      "length": "regular"
+    },
+    "tags": [
+      "针织",
+      "色:红",
+      "羊毛"
+    ]
+  },
+  {
+    "id": "top_17",
+    "name": "雾银斜裁缎面吊带",
+    "name_en": "Silver Bias Satin Camisole",
+    "category": "top",
+    "color": {
+      "name": "雾银",
+      "hex": "#A39FA5",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "fitted",
+    "materials": {
+      "composition": {
+        "value": "醋酸纤维 76% / 粘胶纤维 24%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "斜裁缎纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "high",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 1,
+    "formality": 3,
+    "styles": {
+      "avant_romantic": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "camisole",
+      "texture": "satin",
+      "length": "regular"
+    },
+    "tags": [
+      "缎面",
+      "色:银"
+    ]
+  },
+  {
+    "id": "top_18",
+    "name": "干玫瑰细肩缎面上衣",
+    "name_en": "Rose Satin Camisole",
+    "category": "top",
+    "color": {
+      "name": "干玫瑰",
+      "hex": "#AE8187",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "fitted",
+    "materials": {
+      "composition": {
+        "value": "醋酸纤维 76% / 粘胶纤维 24%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "斜裁缎纹",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "high",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 1,
+    "formality": 3,
+    "styles": {
+      "avant_romantic": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "camisole",
+      "texture": "satin",
+      "length": "regular"
+    },
+    "tags": [
+      "缎面",
+      "色:粉"
+    ]
+  },
+  {
+    "id": "top_19",
+    "name": "麻灰毛圈落肩卫衣",
+    "name_en": "Gray Loopback Hoodie",
+    "category": "top",
+    "color": {
+      "name": "烟灰",
+      "hex": "#818184",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "oversized",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": "背面毛圈",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 2,
+    "styles": {
+      "athleisure": 0.98,
+      "street": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "hoodie",
+      "texture": "jersey",
+      "length": "regular"
+    },
+    "tags": [
+      "汗布",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "top_20",
+    "name": "藏青拉链连帽卫衣",
+    "name_en": "Navy Zip Hoodie",
+    "category": "top",
+    "color": {
+      "name": "藏青",
+      "hex": "#30394C",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": "背面毛圈",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "athleisure": 0.98,
+      "street": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "hoodie",
+      "texture": "jersey",
+      "length": "regular"
+    },
+    "tags": [
+      "汗布",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "top_21",
+    "name": "鼠尾草绿透纱罩衫",
+    "name_en": "Sage Sheer Blouse",
+    "category": "top",
+    "color": {
+      "name": "鼠尾草绿",
+      "hex": "#9BA591",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "棉 70% / 桑蚕丝 30%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "薄纱平纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 1,
+    "formality": 3,
+    "styles": {
+      "avant_romantic": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "blouse",
+      "texture": "sheer",
+      "length": "regular"
+    },
+    "tags": [
+      "薄纱",
+      "色:绿"
+    ]
+  },
+  {
+    "id": "top_22",
+    "name": "酒红软亮缎面垂领衬衣",
+    "name_en": "Wine Satin Cowl Blouse",
+    "category": "top",
+    "color": {
+      "name": "酒红",
+      "hex": "#70343D",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "醋酸纤维 76% / 粘胶纤维 24%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "斜裁缎纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "avant_romantic": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "blouse",
+      "texture": "satin",
+      "length": "regular"
+    },
+    "tags": [
+      "缎面",
+      "色:红"
+    ]
+  },
+  {
+    "id": "top_23",
+    "name": "干玫瑰立褶灯袖衬衫",
+    "name_en": "Rose Pleated Sleeve Blouse",
+    "category": "top",
+    "color": {
+      "name": "干玫瑰",
+      "hex": "#AE8187",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "棉斜纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "avant_romantic": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "blouse",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:粉"
+    ]
+  },
+  {
+    "id": "top_24",
+    "name": "藏青细针翻领针织",
+    "name_en": "Navy Knit Polo",
+    "category": "top",
+    "color": {
+      "name": "藏青",
+      "hex": "#30394C",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "羊毛 85% / 锦纶 15%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "preppy": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "polo",
+      "texture": "knit",
+      "length": "regular"
+    },
+    "tags": [
+      "针织",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "top_25",
+    "name": "奶油白墨线条纹Polo",
+    "name_en": "Cream Striped Cotton Polo",
+    "category": "top",
+    "color": {
+      "name": "奶油白",
+      "hex": "#E8DFCB",
+      "family": "warm"
+    },
+    "pattern": "stripe",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "棉斜纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 2,
+    "formality": 3,
+    "styles": {
+      "preppy": 0.98,
+      "athleisure": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "polo",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:白"
+    ]
+  },
+  {
+    "id": "bottom_01",
+    "name": "炭灰羊毛混纺直筒西裤",
+    "name_en": "Charcoal Straight Wool Trousers",
+    "category": "bottom",
+    "color": {
+      "name": "炭灰",
+      "hex": "#46484C",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "羊毛 90% / 锦纶 10%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "斜纹精纺呢",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 5,
+    "styles": {
+      "urban_minimal": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "wide_trousers",
+      "texture": "wool",
+      "length": "regular"
+    },
+    "tags": [
+      "羊毛",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "bottom_02",
+    "name": "墨黑双褶羊毛阔腿裤",
+    "name_en": "Black Double-Pleat Wool Trousers",
+    "category": "bottom",
+    "color": {
+      "name": "墨黑",
+      "hex": "#232426",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "wide",
+    "materials": {
+      "composition": {
+        "value": "羊毛 90% / 锦纶 10%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "斜纹精纺呢",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 5,
+    "formality": 5,
+    "styles": {
+      "urban_minimal": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "wide_trousers",
+      "texture": "wool",
+      "length": "regular"
+    },
+    "tags": [
+      "羊毛",
+      "色:黑"
+    ]
+  },
+  {
+    "id": "bottom_03",
+    "name": "烟驼压线羊毛阔腿裤",
+    "name_en": "Camel Creased Wool Trousers",
+    "category": "bottom",
+    "color": {
+      "name": "烟驼",
+      "hex": "#A8896D",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "wide",
+    "materials": {
+      "composition": {
+        "value": "羊毛 90% / 锦纶 10%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "斜纹精纺呢",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "wide_trousers",
+      "texture": "wool",
+      "length": "regular"
+    },
+    "tags": [
+      "羊毛",
+      "色:驼"
+    ]
+  },
+  {
+    "id": "bottom_04",
+    "name": "瓷白亚麻高腰阔腿裤",
+    "name_en": "Porcelain Linen Wide Trousers",
+    "category": "bottom",
+    "color": {
+      "name": "瓷白",
+      "hex": "#F2EFE7",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "wide",
+    "materials": {
+      "composition": {
+        "value": "亚麻 62% / 棉 38%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "亚麻平织",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 2,
+    "formality": 4,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "wide_trousers",
+      "texture": "linen",
+      "length": "regular"
+    },
+    "tags": [
+      "亚麻",
+      "色:白"
+    ]
+  },
+  {
+    "id": "bottom_05",
+    "name": "蘑菇褐整烫棉斜纹阔腿裤",
+    "name_en": "Mushroom Twill Wide Trousers",
+    "category": "bottom",
+    "color": {
+      "name": "蘑菇褐",
+      "hex": "#9C8D81",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "wide",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "utility": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "wide_trousers",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:棕"
+    ]
+  },
+  {
+    "id": "bottom_06",
+    "name": "雾靛蓝原色直筒牛仔裤",
+    "name_en": "Indigo Straight Jeans",
+    "category": "bottom",
+    "color": {
+      "name": "雾靛蓝",
+      "hex": "#596D83",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": "靛蓝三上一下斜纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "stiff",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "retro": 0.98,
+      "street": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "straight_jeans",
+      "texture": "denim",
+      "length": "regular"
+    },
+    "tags": [
+      "牛仔",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "bottom_07",
+    "name": "藏青中腰直筒牛仔裤",
+    "name_en": "Navy Straight Jeans",
+    "category": "bottom",
+    "color": {
+      "name": "藏青",
+      "hex": "#30394C",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "棉 98% / 氨纶 2%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "靛蓝三上一下斜纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "stiff",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "urban_minimal": 0.98,
+      "utility": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "straight_jeans",
+      "texture": "denim",
+      "length": "regular"
+    },
+    "tags": [
+      "牛仔",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "bottom_08",
+    "name": "瓷白九分原色牛仔裤",
+    "name_en": "Porcelain Cropped Jeans",
+    "category": "bottom",
+    "color": {
+      "name": "瓷白",
+      "hex": "#F2EFE7",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": "靛蓝三上一下斜纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "stiff",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 3,
+    "styles": {
+      "retro": 0.98,
+      "preppy": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "straight_jeans",
+      "texture": "denim",
+      "length": "cropped"
+    },
+    "tags": [
+      "牛仔",
+      "色:白"
+    ]
+  },
+  {
+    "id": "bottom_09",
+    "name": "墨黑羊毛窄脚西裤",
+    "name_en": "Black Slim Wool Trousers",
+    "category": "bottom",
+    "color": {
+      "name": "墨黑",
+      "hex": "#232426",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "fitted",
+    "materials": {
+      "composition": {
+        "value": "羊毛 90% / 锦纶 10%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "斜纹精纺呢",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 5,
+    "styles": {
+      "urban_minimal": 0.98,
+      "preppy": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "slim_trousers",
+      "texture": "wool",
+      "length": "regular"
+    },
+    "tags": [
+      "羊毛",
+      "色:黑",
+      "紧身裤"
+    ]
+  },
+  {
+    "id": "bottom_10",
+    "name": "藏青锥形弹力通勤裤",
+    "name_en": "Navy Slim Stretch Trousers",
+    "category": "bottom",
+    "color": {
+      "name": "藏青",
+      "hex": "#30394C",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "fitted",
+    "materials": {
+      "composition": {
+        "value": "棉 95% / 氨纶 5%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "棉单面汗布",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "athleisure": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "slim_trousers",
+      "texture": "jersey",
+      "length": "regular"
+    },
+    "tags": [
+      "汗布",
+      "色:蓝",
+      "紧身裤"
+    ]
+  },
+  {
+    "id": "bottom_11",
+    "name": "石褐高腰锥形斜纹裤",
+    "name_en": "Stone Slim Twill Trousers",
+    "category": "bottom",
+    "color": {
+      "name": "石褐",
+      "hex": "#82776C",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "fitted",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "棉斜纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "preppy": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "slim_trousers",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:棕",
+      "紧身裤"
+    ]
+  },
+  {
+    "id": "bottom_12",
+    "name": "烟灰羊毛细褶及膝裙",
+    "name_en": "Smoke Pleated Wool Skirt",
+    "category": "bottom",
+    "color": {
+      "name": "烟灰",
+      "hex": "#818184",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "a_line",
+    "materials": {
+      "composition": {
+        "value": "羊毛 90% / 锦纶 10%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "斜纹精纺呢",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "preppy": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "pleated_skirt",
+      "texture": "wool",
+      "length": "regular"
+    },
+    "tags": [
+      "羊毛",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "bottom_13",
+    "name": "咖啡棕细格花呢长褶裙",
+    "name_en": "Coffee Checked Tweed Pleat Skirt",
+    "category": "bottom",
+    "color": {
+      "name": "咖啡棕",
+      "hex": "#5C433A",
+      "family": "earth"
+    },
+    "pattern": "check",
+    "silhouette": "a_line",
+    "materials": {
+      "composition": {
+        "value": "羊毛 64% / 棉 36%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "花式粗纺",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "preppy": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "pleated_skirt",
+      "texture": "tweed",
+      "length": "long"
+    },
+    "tags": [
+      "花呢",
+      "色:棕"
+    ]
+  },
+  {
+    "id": "bottom_14",
+    "name": "藏青羊毛宽褶及膝裙",
+    "name_en": "Navy Broad-Pleat Wool Skirt",
+    "category": "bottom",
+    "color": {
+      "name": "藏青",
+      "hex": "#30394C",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "a_line",
+    "materials": {
+      "composition": {
+        "value": "羊毛 90% / 锦纶 10%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "斜纹精纺呢",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "preppy": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "pleated_skirt",
+      "texture": "wool",
+      "length": "regular"
+    },
+    "tags": [
+      "羊毛",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "bottom_15",
+    "name": "雾银斜裁软缎长裙",
+    "name_en": "Silver Bias Satin Skirt",
+    "category": "bottom",
+    "color": {
+      "name": "雾银",
+      "hex": "#A39FA5",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "a_line",
+    "materials": {
+      "composition": {
+        "value": "醋酸纤维 76% / 粘胶纤维 24%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "斜裁缎纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "high",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "avant_romantic": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "slip_skirt",
+      "texture": "satin",
+      "length": "long"
+    },
+    "tags": [
+      "缎面",
+      "色:银"
+    ]
+  },
+  {
+    "id": "bottom_16",
+    "name": "酒红暗纹缎面中长裙",
+    "name_en": "Wine Jacquard Satin Skirt",
+    "category": "bottom",
+    "color": {
+      "name": "酒红",
+      "hex": "#70343D",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "醋酸纤维 76% / 粘胶纤维 24%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "斜裁缎纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "avant_romantic": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "slip_skirt",
+      "texture": "satin",
+      "length": "long"
+    },
+    "tags": [
+      "缎面",
+      "色:红"
+    ]
+  },
+  {
+    "id": "bottom_17",
+    "name": "墨黑双层垂坠缎裙",
+    "name_en": "Black Double-Layer Satin Skirt",
+    "category": "bottom",
+    "color": {
+      "name": "墨黑",
+      "hex": "#232426",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "醋酸纤维 76% / 粘胶纤维 24%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "斜裁缎纹",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "high",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "avant_romantic": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "slip_skirt",
+      "texture": "satin",
+      "length": "regular"
+    },
+    "tags": [
+      "缎面",
+      "色:黑"
+    ]
+  },
+  {
+    "id": "bottom_18",
+    "name": "苔绿斜纹抽绳工装裤",
+    "name_en": "Moss Drawstring Cargo Trousers",
+    "category": "bottom",
+    "color": {
+      "name": "苔绿",
+      "hex": "#697459",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "wide",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "棉斜纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "utility": 0.98,
+      "street": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "cargo_pants",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:绿"
+    ]
+  },
+  {
+    "id": "bottom_19",
+    "name": "青石灰防泼水束口工装裤",
+    "name_en": "Slate Nylon Cargo Trousers",
+    "category": "bottom",
+    "color": {
+      "name": "青石灰",
+      "hex": "#657278",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "锦纶 92% / 氨纶 8%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "utility": 0.98,
+      "athleisure": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "cargo_pants",
+      "texture": "nylon",
+      "length": "regular"
+    },
+    "tags": [
+      "尼龙",
+      "色:灰",
+      "防泼水"
+    ]
+  },
+  {
+    "id": "bottom_20",
+    "name": "橄榄绿直筒多袋长裤",
+    "name_en": "Olive Straight Cargo Pants",
+    "category": "bottom",
+    "color": {
+      "name": "橄榄绿",
+      "hex": "#66674D",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "棉斜纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "utility": 0.98,
+      "street": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "cargo_pants",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:绿"
+    ]
+  },
+  {
+    "id": "bottom_21",
+    "name": "燕麦亚麻百慕大短裤",
+    "name_en": "Oat Linen Bermuda Shorts",
+    "category": "bottom",
+    "color": {
+      "name": "燕麦",
+      "hex": "#C5B49D",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "wide",
+    "materials": {
+      "composition": {
+        "value": "亚麻 62% / 棉 38%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "亚麻平织",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 1,
+    "formality": 3,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "shorts",
+      "texture": "linen",
+      "length": "regular"
+    },
+    "tags": [
+      "亚麻",
+      "色:米"
+    ]
+  },
+  {
+    "id": "bottom_22",
+    "name": "藏青尼龙跑步短裤",
+    "name_en": "Navy Nylon Running Shorts",
+    "category": "bottom",
+    "color": {
+      "name": "藏青",
+      "hex": "#30394C",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "锦纶 92% / 氨纶 8%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "高密平纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 1,
+    "formality": 2,
+    "styles": {
+      "athleisure": 0.98,
+      "street": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "shorts",
+      "texture": "nylon",
+      "length": "regular"
+    },
+    "tags": [
+      "尼龙",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "bottom_23",
+    "name": "干玫瑰粗花呢短裙",
+    "name_en": "Rose Tweed Mini Skirt",
+    "category": "bottom",
+    "color": {
+      "name": "干玫瑰",
+      "hex": "#AE8187",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "a_line",
+    "materials": {
+      "composition": {
+        "value": "羊毛 64% / 棉 36%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "花式粗纺",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "stiff",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 2,
+    "formality": 3,
+    "styles": {
+      "avant_romantic": 0.98,
+      "preppy": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "mini_skirt",
+      "texture": "tweed",
+      "length": "regular"
+    },
+    "tags": [
+      "花呢",
+      "色:粉"
+    ]
+  },
+  {
+    "id": "bottom_24",
+    "name": "深栗棕灯芯绒A字短裙",
+    "name_en": "Chestnut Corduroy Mini Skirt",
+    "category": "bottom",
+    "color": {
+      "name": "深栗棕",
+      "hex": "#503B36",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "a_line",
+    "materials": {
+      "composition": {
+        "value": "棉 98% / 氨纶 2%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "八条灯芯绒",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "stiff",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 2,
+    "formality": 3,
+    "styles": {
+      "retro": 0.98,
+      "preppy": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "mini_skirt",
+      "texture": "corduroy",
+      "length": "regular"
+    },
+    "tags": [
+      "灯芯绒",
+      "色:棕"
+    ]
+  },
+  {
+    "id": "onepiece_01",
+    "name": "酒红斜裁双层缎面吊带裙",
+    "name_en": "Wine Double-Layer Satin Slip Dress",
+    "category": "onepiece",
+    "color": {
+      "name": "酒红",
+      "hex": "#70343D",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "a_line",
+    "materials": {
+      "composition": {
+        "value": "醋酸纤维 76% / 粘胶纤维 24%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "sheen": {
+        "value": "high",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "avant_romantic": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "slip_dress",
+      "texture": "satin",
+      "length": "long"
+    },
+    "tags": [
+      "缎面",
+      "色:红"
+    ]
+  },
+  {
+    "id": "onepiece_02",
+    "name": "墨黑垂坠细肩缎裙",
+    "name_en": "Black Bias Satin Slip Dress",
+    "category": "onepiece",
+    "color": {
+      "name": "墨黑",
+      "hex": "#232426",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "醋酸纤维 76% / 粘胶纤维 24%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "斜裁缎纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "high",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 2,
+    "formality": 4,
+    "styles": {
+      "avant_romantic": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "slip_dress",
+      "texture": "satin",
+      "length": "long"
+    },
+    "tags": [
+      "缎面",
+      "色:黑"
+    ]
+  },
+  {
+    "id": "onepiece_03",
+    "name": "干玫瑰斜纹缎面长裙",
+    "name_en": "Rose Twill Satin Slip Dress",
+    "category": "onepiece",
+    "color": {
+      "name": "干玫瑰",
+      "hex": "#AE8187",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "a_line",
+    "materials": {
+      "composition": {
+        "value": "醋酸纤维 76% / 粘胶纤维 24%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "斜裁缎纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "high",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 2,
+    "formality": 3,
+    "styles": {
+      "avant_romantic": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "slip_dress",
+      "texture": "satin",
+      "length": "long"
+    },
+    "tags": [
+      "缎面",
+      "色:粉"
+    ]
+  },
+  {
+    "id": "onepiece_04",
+    "name": "瓷白棉府绸束腰衬衫裙",
+    "name_en": "Porcelain Poplin Shirt Dress",
+    "category": "onepiece",
+    "color": {
+      "name": "瓷白",
+      "hex": "#F2EFE7",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "a_line",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "高密府绸",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "preppy": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "shirt_dress",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:白"
+    ]
+  },
+  {
+    "id": "onepiece_05",
+    "name": "苔绿双袋棉斜纹衬衫裙",
+    "name_en": "Moss Twill Shirt Dress",
+    "category": "onepiece",
+    "color": {
+      "name": "苔绿",
+      "hex": "#697459",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "棉斜纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 3,
+    "formality": 3,
+    "styles": {
+      "utility": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "shirt_dress",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "棉",
+      "色:绿"
+    ]
+  },
+  {
+    "id": "onepiece_06",
+    "name": "雾靛蓝软牛仔衬衫裙",
+    "name_en": "Indigo Denim Shirt Dress",
+    "category": "onepiece",
+    "color": {
+      "name": "雾靛蓝",
+      "hex": "#596D83",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "棉 98% / 氨纶 2%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "靛蓝三上一下斜纹",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "stiff",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "retro": 0.98,
+      "street": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "shirt_dress",
+      "texture": "denim",
+      "length": "regular"
+    },
+    "tags": [
+      "牛仔",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "onepiece_07",
+    "name": "燕麦细针羊毛中长裙",
+    "name_en": "Oat Fine Wool Knit Dress",
+    "category": "onepiece",
+    "color": {
+      "name": "燕麦",
+      "hex": "#C5B49D",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "羊毛 85% / 锦纶 15%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "细针单面罗纹",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "knit_dress",
+      "texture": "knit",
+      "length": "long"
+    },
+    "tags": [
+      "针织",
+      "色:米",
+      "羊毛"
+    ]
+  },
+  {
+    "id": "onepiece_08",
+    "name": "烟灰罗纹高领长裙",
+    "name_en": "Smoke Ribbed Knit Dress",
+    "category": "onepiece",
+    "color": {
+      "name": "烟灰",
+      "hex": "#818184",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "fitted",
+    "materials": {
+      "composition": {
+        "value": "羊毛 85% / 锦纶 15%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "细针单面罗纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 5,
+    "formality": 4,
+    "styles": {
+      "urban_minimal": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "knit_dress",
+      "texture": "knit",
+      "length": "long"
+    },
+    "tags": [
+      "针织",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "onepiece_09",
+    "name": "藏青双面针织衬领裙",
+    "name_en": "Navy Double-Knit Collar Dress",
+    "category": "onepiece",
+    "color": {
+      "name": "藏青",
+      "hex": "#30394C",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "a_line",
+    "materials": {
+      "composition": {
+        "value": "羊毛 85% / 锦纶 15%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "细针单面罗纹",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 5,
+    "formality": 4,
+    "styles": {
+      "preppy": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "knit_dress",
+      "texture": "knit",
+      "length": "regular"
+    },
+    "tags": [
+      "针织",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "onepiece_10",
+    "name": "咖啡棕粗针柱形连衣裙",
+    "name_en": "Coffee Column Knit Dress",
+    "category": "onepiece",
+    "color": {
+      "name": "咖啡棕",
+      "hex": "#5C433A",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "羊毛 85% / 锦纶 15%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "粗针罗纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 5,
+    "formality": 3,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "knit_dress",
+      "texture": "knit",
+      "length": "long"
+    },
+    "tags": [
+      "针织",
+      "色:棕",
+      "厚针织"
+    ]
+  },
+  {
+    "id": "shoes_01",
+    "name": "墨黑磨面皮便士乐福鞋",
+    "name_en": "Black Matte Penny Loafers",
+    "category": "shoes",
+    "color": {
+      "name": "墨黑",
+      "hex": "#232426",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 5,
+    "styles": {
+      "urban_minimal": 0.98,
+      "preppy": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "loafers",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:黑"
+    ]
+  },
+  {
+    "id": "shoes_02",
+    "name": "深栗棕软皮便士乐福鞋",
+    "name_en": "Chestnut Penny Loafers",
+    "category": "shoes",
+    "color": {
+      "name": "深栗棕",
+      "hex": "#503B36",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "preppy": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "loafers",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:棕"
+    ]
+  },
+  {
+    "id": "shoes_03",
+    "name": "蘑菇褐绒面圆头乐福鞋",
+    "name_en": "Mushroom Suede Loafers",
+    "category": "shoes",
+    "color": {
+      "name": "蘑菇褐",
+      "hex": "#9C8D81",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "反绒牛皮",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "绒面磨毛",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "loafers",
+      "texture": "suede",
+      "length": "regular"
+    },
+    "tags": [
+      "绒面革",
+      "色:棕"
+    ]
+  },
+  {
+    "id": "shoes_04",
+    "name": "瓷白薄底皮面运动鞋",
+    "name_en": "Porcelain Slim Leather Sneakers",
+    "category": "shoes",
+    "color": {
+      "name": "瓷白",
+      "hex": "#F2EFE7",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 3,
+    "styles": {
+      "urban_minimal": 0.98,
+      "athleisure": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "sneakers",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:白"
+    ]
+  },
+  {
+    "id": "shoes_05",
+    "name": "冰岩蓝拼皮平底训练鞋",
+    "name_en": "Ice Blue Leather Trainers",
+    "category": "shoes",
+    "color": {
+      "name": "冰岩蓝",
+      "hex": "#ADBFC9",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 3,
+    "styles": {
+      "athleisure": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "sneakers",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "shoes_06",
+    "name": "青石灰尼龙拼面跑鞋",
+    "name_en": "Slate Nylon Runners",
+    "category": "shoes",
+    "color": {
+      "name": "青石灰",
+      "hex": "#657278",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "锦纶 92% / 氨纶 8%",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "高密平纹",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 2,
+    "styles": {
+      "athleisure": 0.98,
+      "utility": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "sneakers",
+      "texture": "nylon",
+      "length": "regular"
+    },
+    "tags": [
+      "尼龙",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "shoes_07",
+    "name": "雾靛蓝烟胶底绒面训练鞋",
+    "name_en": "Indigo Suede Gum-Sole Trainers",
+    "category": "shoes",
+    "color": {
+      "name": "雾靛蓝",
+      "hex": "#596D83",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "反绒牛皮",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 3,
+    "formality": 2,
+    "styles": {
+      "retro": 0.98,
+      "street": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "sneakers",
+      "texture": "suede",
+      "length": "regular"
+    },
+    "tags": [
+      "绒面革",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "shoes_08",
+    "name": "奶油白尼龙厚底跑鞋",
+    "name_en": "Cream Nylon Chunky Sneakers",
+    "category": "shoes",
+    "color": {
+      "name": "奶油白",
+      "hex": "#E8DFCB",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "锦纶 92% / 氨纶 8%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "高密平纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 2,
+    "styles": {
+      "street": 0.98,
+      "athleisure": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "chunky_sneakers",
+      "texture": "nylon",
+      "length": "regular"
+    },
+    "tags": [
+      "尼龙",
+      "色:白"
+    ]
+  },
+  {
+    "id": "shoes_09",
+    "name": "钴蓝焦胶底厚底运动鞋",
+    "name_en": "Cobalt Nylon Platform Sneakers",
+    "category": "shoes",
+    "color": {
+      "name": "钴蓝",
+      "hex": "#344F95",
+      "family": "bright"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "锦纶 92% / 氨纶 8%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "高密平纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 2,
+    "styles": {
+      "street": 0.98,
+      "athleisure": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "chunky_sneakers",
+      "texture": "nylon",
+      "length": "regular"
+    },
+    "tags": [
+      "尼龙",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "shoes_10",
+    "name": "苔绿皮面厚底徒步鞋",
+    "name_en": "Moss Leather Trail Sneakers",
+    "category": "shoes",
+    "color": {
+      "name": "苔绿",
+      "hex": "#697459",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "relaxed",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "utility": 0.98,
+      "athleisure": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "chunky_sneakers",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:绿"
+    ]
+  },
+  {
+    "id": "shoes_11",
+    "name": "墨黑方头哑皮短靴",
+    "name_en": "Black Square-Toe Leather Ankle Boots",
+    "category": "shoes",
+    "color": {
+      "name": "墨黑",
+      "hex": "#232426",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 5,
+    "styles": {
+      "urban_minimal": 0.98,
+      "avant_romantic": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "ankle_boots",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:黑",
+      "哑光"
+    ]
+  },
+  {
+    "id": "shoes_12",
+    "name": "咖啡棕细绒切尔西短靴",
+    "name_en": "Coffee Suede Chelsea Boots",
+    "category": "shoes",
+    "color": {
+      "name": "咖啡棕",
+      "hex": "#5C433A",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "反绒牛皮",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "绒面磨毛",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "ankle_boots",
+      "texture": "suede",
+      "length": "regular"
+    },
+    "tags": [
+      "绒面革",
+      "色:棕"
+    ]
+  },
+  {
+    "id": "shoes_13",
+    "name": "深栗棕厚底系带短靴",
+    "name_en": "Chestnut Lace-Up Ankle Boots",
+    "category": "shoes",
+    "color": {
+      "name": "深栗棕",
+      "hex": "#503B36",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 5,
+    "formality": 3,
+    "styles": {
+      "utility": 0.98,
+      "street": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "ankle_boots",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:棕"
+    ]
+  },
+  {
+    "id": "shoes_14",
+    "name": "青石灰防泼水尼龙短靴",
+    "name_en": "Slate Nylon Ankle Boots",
+    "category": "shoes",
+    "color": {
+      "name": "青石灰",
+      "hex": "#657278",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "锦纶 92% / 氨纶 8%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "防泼水高密平纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 5,
+    "formality": 3,
+    "styles": {
+      "utility": 0.98,
+      "athleisure": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "ankle_boots",
+      "texture": "nylon",
+      "length": "regular"
+    },
+    "tags": [
+      "尼龙",
+      "色:灰",
+      "防泼水"
+    ]
+  },
+  {
+    "id": "shoes_15",
+    "name": "藏青压线细头皮短靴",
+    "name_en": "Navy Pointed Leather Ankle Boots",
+    "category": "shoes",
+    "color": {
+      "name": "藏青",
+      "hex": "#30394C",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "urban_minimal": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "ankle_boots",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "shoes_16",
+    "name": "墨黑直筒及膝骑士靴",
+    "name_en": "Black Knee-High Riding Boots",
+    "category": "shoes",
+    "color": {
+      "name": "墨黑",
+      "hex": "#232426",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 5,
+    "formality": 4,
+    "styles": {
+      "retro": 0.98,
+      "avant_romantic": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "tall_boots",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:黑"
+    ]
+  },
+  {
+    "id": "shoes_17",
+    "name": "牛血红细跟长筒靴",
+    "name_en": "Oxblood Tall Leather Boots",
+    "category": "shoes",
+    "color": {
+      "name": "牛血红",
+      "hex": "#58343B",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 5,
+    "formality": 4,
+    "styles": {
+      "avant_romantic": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "winter",
+      "autumn"
+    ],
+    "render": {
+      "shape": "tall_boots",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:红"
+    ]
+  },
+  {
+    "id": "shoes_18",
+    "name": "雾银缎面低跟浅口鞋",
+    "name_en": "Silver Satin Low Pumps",
+    "category": "shoes",
+    "color": {
+      "name": "雾银",
+      "hex": "#A39FA5",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "醋酸纤维 76% / 粘胶纤维 24%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "斜裁缎纹",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "high",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 2,
+    "formality": 5,
+    "styles": {
+      "avant_romantic": 0.98,
+      "quiet_luxury": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "pumps",
+      "texture": "satin",
+      "length": "regular"
+    },
+    "tags": [
+      "缎面",
+      "色:银"
+    ]
+  },
+  {
+    "id": "shoes_19",
+    "name": "烟驼软皮方头浅口鞋",
+    "name_en": "Camel Leather Square-Toe Pumps",
+    "category": "shoes",
+    "color": {
+      "name": "烟驼",
+      "hex": "#A8896D",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "drape": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 2,
+    "formality": 4,
+    "styles": {
+      "quiet_luxury": 0.98,
+      "urban_minimal": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "pumps",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:驼"
+    ]
+  },
+  {
+    "id": "shoes_20",
+    "name": "酒红漆皮圆头玛丽珍",
+    "name_en": "Wine Patent Mary Janes",
+    "category": "shoes",
+    "color": {
+      "name": "酒红",
+      "hex": "#70343D",
+      "family": "warm"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": "漆膜镜面",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "high",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "avant_romantic": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "mary_janes",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:红",
+      "漆皮"
+    ]
+  },
+  {
+    "id": "shoes_21",
+    "name": "瓷白双扣带玛丽珍",
+    "name_en": "Porcelain Double-Strap Mary Janes",
+    "category": "shoes",
+    "color": {
+      "name": "瓷白",
+      "hex": "#F2EFE7",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "preppy": 0.98,
+      "retro": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "mary_janes",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:白"
+    ]
+  },
+  {
+    "id": "shoes_22",
+    "name": "炭灰磨面皮德比鞋",
+    "name_en": "Charcoal Matte Leather Derbies",
+    "category": "shoes",
+    "color": {
+      "name": "炭灰",
+      "hex": "#46484C",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": null,
+        "evidence": "unknown"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 5,
+    "styles": {
+      "urban_minimal": 0.98,
+      "preppy": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "derby",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "shoes_23",
+    "name": "橄榄绿粗齿底德比鞋",
+    "name_en": "Olive Lug-Sole Leather Derbies",
+    "category": "shoes",
+    "color": {
+      "name": "橄榄绿",
+      "hex": "#66674D",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "image_inferred"
+      },
+      "weave": {
+        "value": "细粒磨面",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "user_described"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "user_described"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "utility": 0.98,
+      "preppy": 0.8
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "derby",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:绿"
+    ]
+  },
+  {
+    "id": "outer_24",
+    "name": "炭灰粗针落肩开衫",
+    "name_en": "Charcoal Chunky Drop-Shoulder Cardigan",
+    "category": "outer",
+    "color": {
+      "name": "炭灰",
+      "hex": "#4A4A4C",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "oversized",
+    "materials": {
+      "composition": {
+        "value": "羊毛 70% / 羊驼毛 30%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "粗针平针",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "heavy",
+        "evidence": "image_inferred"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 3,
+    "styles": {
+      "avant_romantic": 0.7,
+      "urban_minimal": 0.6,
+      "street": 0.3
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "cardigan",
+      "texture": "knit",
+      "length": "regular"
+    },
+    "tags": [
+      "针织",
+      "粗针",
+      "色:灰"
+    ]
+  },
+  {
+    "id": "onepiece_11",
+    "name": "雾银斜裁缎面吊带长裙",
+    "name_en": "Mist-Silver Bias Satin Slip Dress",
+    "category": "onepiece",
+    "color": {
+      "name": "雾银",
+      "hex": "#B9B4AC",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "a_line",
+    "materials": {
+      "composition": {
+        "value": "醋酸 70% / 粘胶 30%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "缎纹",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "high",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "avant_romantic": 0.95,
+      "quiet_luxury": 0.4,
+      "urban_minimal": 0.3
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "slip_dress",
+      "texture": "satin",
+      "length": "long"
+    },
+    "tags": [
+      "缎面",
+      "斜裁",
+      "色:银"
+    ]
+  },
+  {
+    "id": "top_26",
+    "name": "奶油白羊绒细针高领",
+    "name_en": "Cream Cashmere Fine-Gauge Turtleneck",
+    "category": "top",
+    "color": {
+      "name": "奶油白",
+      "hex": "#ECE5D6",
+      "family": "neutral"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "羊绒 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "细针平针",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "user_described"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 4,
+    "styles": {
+      "quiet_luxury": 0.95,
+      "urban_minimal": 0.6
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "turtleneck",
+      "texture": "knit",
+      "length": "regular"
+    },
+    "tags": [
+      "针织",
+      "羊绒",
+      "色:白"
+    ]
+  },
+  {
+    "id": "top_27",
+    "name": "墨线海魂条纹长袖衫",
+    "name_en": "Ink-Stripe Breton Long-Sleeve Tee",
+    "category": "top",
+    "color": {
+      "name": "奶油白",
+      "hex": "#EFE9DC",
+      "family": "neutral"
+    },
+    "pattern": "stripe",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "棉 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "平纹针织",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "soft",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 1,
+    "formality": 3,
+    "styles": {
+      "retro": 0.9,
+      "preppy": 0.6,
+      "urban_minimal": 0.3
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "tee",
+      "texture": "cotton",
+      "length": "regular"
+    },
+    "tags": [
+      "条纹",
+      "棉",
+      "色:白"
+    ]
+  },
+  {
+    "id": "shoes_24",
+    "name": "深栗棕皮面德比鞋",
+    "name_en": "Chestnut Leather Derby",
+    "category": "shoes",
+    "color": {
+      "name": "深栗棕",
+      "hex": "#5A3A2A",
+      "family": "earth"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "头层牛皮",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "光面",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "image_inferred"
+      }
+    },
+    "warmth": 4,
+    "formality": 5,
+    "styles": {
+      "retro": 0.9,
+      "preppy": 0.6,
+      "urban_minimal": 0.3
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "derby",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "色:棕"
+    ]
+  },
+  {
+    "id": "outer_25",
+    "name": "藏青羊毛学院西装",
+    "name_en": "Navy Wool Prep Blazer",
+    "category": "outer",
+    "color": {
+      "name": "藏青",
+      "hex": "#24304F",
+      "family": "cool"
+    },
+    "pattern": "solid",
+    "silhouette": "fitted",
+    "materials": {
+      "composition": {
+        "value": "羊毛 100%",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "精纺斜纹",
+        "evidence": "user_described"
+      },
+      "sheen": {
+        "value": "matte",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 4,
+    "formality": 5,
+    "styles": {
+      "preppy": 0.95,
+      "urban_minimal": 0.5,
+      "retro": 0.3
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "render": {
+      "shape": "blazer",
+      "texture": "wool",
+      "length": "regular"
+    },
+    "tags": [
+      "西装",
+      "羊毛",
+      "色:蓝"
+    ]
+  },
+  {
+    "id": "shoes_25",
+    "name": "墨黑漆皮玛丽珍",
+    "name_en": "Black Patent Mary Janes",
+    "category": "shoes",
+    "color": {
+      "name": "墨黑",
+      "hex": "#1C1C1E",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "straight",
+    "materials": {
+      "composition": {
+        "value": "漆皮牛皮",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "漆面",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "high",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "user_described"
+      },
+      "drape": {
+        "value": "medium",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": null,
+        "evidence": "unknown"
+      }
+    },
+    "warmth": 3,
+    "formality": 4,
+    "styles": {
+      "preppy": 0.85,
+      "avant_romantic": 0.5,
+      "retro": 0.4
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "interview",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "mary_janes",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "漆皮",
+      "色:黑"
+    ]
+  },
+  {
+    "id": "top_28",
+    "name": "墨黑网纱贴身上衣",
+    "name_en": "Black Mesh Fitted Top",
+    "category": "top",
+    "color": {
+      "name": "墨黑",
+      "hex": "#1E1E20",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "fitted",
+    "materials": {
+      "composition": {
+        "value": "锦纶 85% / 氨纶 15%",
+        "evidence": "user_described"
+      },
+      "weave": {
+        "value": "六角网眼",
+        "evidence": "image_inferred"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "image_inferred"
+      },
+      "weight": {
+        "value": "light",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "fluid",
+        "evidence": "verified"
+      },
+      "structure": {
+        "value": "unstructured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 1,
+    "formality": 3,
+    "styles": {
+      "avant_romantic": 0.8,
+      "street": 0.6
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "blouse",
+      "texture": "sheer",
+      "length": "regular"
+    },
+    "tags": [
+      "网纱",
+      "色:黑"
+    ]
+  },
+  {
+    "id": "bottom_25",
+    "name": "墨黑皮面A字短裙",
+    "name_en": "Black Leather A-Line Mini Skirt",
+    "category": "bottom",
+    "color": {
+      "name": "墨黑",
+      "hex": "#1A1A1B",
+      "family": "dark"
+    },
+    "pattern": "solid",
+    "silhouette": "a_line",
+    "materials": {
+      "composition": {
+        "value": "羊皮",
+        "evidence": "verified"
+      },
+      "weave": {
+        "value": "光面",
+        "evidence": "verified"
+      },
+      "sheen": {
+        "value": "soft",
+        "evidence": "verified"
+      },
+      "weight": {
+        "value": "mid",
+        "evidence": "verified"
+      },
+      "drape": {
+        "value": "stiff",
+        "evidence": "image_inferred"
+      },
+      "structure": {
+        "value": "structured",
+        "evidence": "verified"
+      }
+    },
+    "warmth": 2,
+    "formality": 3,
+    "styles": {
+      "street": 0.75,
+      "avant_romantic": 0.65,
+      "retro": 0.3
+    },
+    "occasions": [
+      "weekend",
+      "travel",
+      "commute",
+      "date",
+      "campus",
+      "concert",
+      "party"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "render": {
+      "shape": "mini_skirt",
+      "texture": "leather",
+      "length": "regular"
+    },
+    "tags": [
+      "皮革",
+      "短裙",
+      "色:黑"
+    ]
+  }
+]

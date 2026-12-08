@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic>=2.12,<3
+sqlalchemy>=2
+pillow
+python-multipart
+httpx
+pytest
+psycopg[binary]>=3

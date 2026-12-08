@@ -1,0 +1,202 @@
+[
+  {
+    "series": "urban_minimal",
+    "version": "v0.3",
+    "target_scenes": [
+      "commute",
+      "interview",
+      "travel",
+      "weekend"
+    ],
+    "typical_combos": [
+      "长大衣 + 高领针织 + 阔腿西裤 + 乐福鞋",
+      "落肩西装 + 府绸衬衫 + 直筒牛仔裤 + 德比鞋",
+      "棉斜纹风衣 + 细针Polo + 直筒裤 + 皮面运动鞋",
+      "短西装 + 罗纹半高领 + 羊毛褶裙 + 方头短靴"
+    ],
+    "counter_examples": [
+      "紧肩西装叠粗针毛衣，抬手时袖根牵扯",
+      "长外套与低腰裤都无收口，腰线消失",
+      "冷灰全身同时加入三处跳色，视线找不到落点"
+    ],
+    "break_conditions": [
+      "鞋与裤同深时，可让高领和外套跨两个明度",
+      "破例加入缎裙时，让外套与鞋保留哑面",
+      "外套放量时，袖口和鞋头至少一处收窄"
+    ],
+    "review_notes": [
+      "上身有两处直线时，以裤褶或鞋头给视觉落点",
+      "通勤抬臂、坐下都要留松量，光泽集中在一个位置"
+    ],
+    "label": "都市极简"
+  },
+  {
+    "series": "avant_romantic",
+    "version": "v0.3",
+    "target_scenes": [
+      "concert",
+      "party",
+      "date",
+      "weekend"
+    ],
+    "typical_combos": [
+      "茧形大衣 + 垂领缎衫 + 细褶裙 + 细跟长靴",
+      "短皮夹克 + 透纱衬衫 + 直筒裤 + 方头短靴",
+      "斜裁缎面长裙 + 罗纹开衫 + 低跟玛丽珍",
+      "落肩西装 + 缎面吊带 + 宽褶裤 + 低跟鞋"
+    ],
+    "counter_examples": [
+      "两件镜面材质同时占大面积，室内灯下失去主次",
+      "薄纱与短裙叠加，在室外候场缺少保暖层",
+      "飘动裙摆盖住宽筒靴，走动时裙口反复勾住"
+    ],
+    "break_conditions": [
+      "上下都亮时，留深色哑光外套隔开两块反光面",
+      "同色的软与硬可并置，让边缘而非色差说话",
+      "冷夜用长外套和高筒靴给斜裁裙留一段可见裙摆"
+    ],
+    "review_notes": [
+      "首先看动静关系，裙摆流动时给肩线或鞋楦一个停顿",
+      "高光保留一处主角，第二处只露窄边"
+    ],
+    "label": "先锋浪漫·材质实验"
+  },
+  {
+    "series": "quiet_luxury",
+    "version": "v0.1",
+    "target_scenes": [
+      "commute",
+      "date",
+      "interview"
+    ],
+    "typical_combos": [
+      "双面呢大衣 + 羊绒衫 + 阔腿裤 + 乐福鞋",
+      "细针针织裙 + 方头短靴"
+    ],
+    "counter_examples": [
+      "松软面料从肩到脚会压低视觉重心"
+    ],
+    "break_conditions": [
+      "用哑面短靴收住通身针织"
+    ],
+    "review_notes": [
+      "同一暖调里保留深浅两级，近看分得出组织"
+    ],
+    "label": "静奢"
+  },
+  {
+    "series": "retro",
+    "version": "v0.1",
+    "target_scenes": [
+      "date",
+      "weekend",
+      "campus"
+    ],
+    "typical_combos": [
+      "灯芯绒夹克 + 罗纹针织 + 直筒牛仔裤 + 玛丽珍",
+      "短皮夹克 + 缎裙 + 长靴"
+    ],
+    "counter_examples": [
+      "格纹与多道饰边挤在上半身"
+    ],
+    "break_conditions": [
+      "加入缎裙时，鞋和外套保留深棕"
+    ],
+    "review_notes": [
+      "用一处旧式鞋楦带出年代感"
+    ],
+    "label": "复古"
+  },
+  {
+    "series": "street",
+    "version": "v0.1",
+    "target_scenes": [
+      "concert",
+      "weekend",
+      "campus"
+    ],
+    "typical_combos": [
+      "飞行夹克 + 连帽卫衣 + 直筒牛仔裤 + 厚底鞋",
+      "牛仔夹克 + 重棉T恤 + 工装裤 + 运动鞋"
+    ],
+    "counter_examples": [
+      "落肩、宽腿、厚底同时加满"
+    ],
+    "break_conditions": [
+      "裤脚较宽时把外套缩到髋线上方"
+    ],
+    "review_notes": [
+      "实穿要看站立和走动时裤脚的堆量"
+    ],
+    "label": "街头"
+  },
+  {
+    "series": "athleisure",
+    "version": "v0.1",
+    "target_scenes": [
+      "travel",
+      "weekend",
+      "campus"
+    ],
+    "typical_combos": [
+      "轻壳 + 毛圈卫衣 + 束口工装裤 + 跑鞋",
+      "短款羽绒服 + 翻领针织 + 锥形裤 + 跑鞋"
+    ],
+    "counter_examples": [
+      "薄面层贴身时不宜外加僵硬束脚裤"
+    ],
+    "break_conditions": [
+      "运动鞋入通勤时与裤子保持同一明度"
+    ],
+    "review_notes": [
+      "优先给肩肘和膝部留活动量"
+    ],
+    "label": "运动休闲"
+  },
+  {
+    "series": "preppy",
+    "version": "v0.1",
+    "target_scenes": [
+      "campus",
+      "commute",
+      "interview"
+    ],
+    "typical_combos": [
+      "粗针开衫 + 条纹衬衫 + 羊毛褶裙 + 乐福鞋",
+      "花呢短西装 + 翻领针织 + 直筒裤 + 德比鞋"
+    ],
+    "counter_examples": [
+      "尖领、密褶和格纹都抢上半身"
+    ],
+    "break_conditions": [
+      "两处学院元素之外，以直线外套压住甜度"
+    ],
+    "review_notes": [
+      "检查翻领、褶线与鞋头是否疏密协调"
+    ],
+    "label": "学院"
+  },
+  {
+    "series": "utility",
+    "version": "v0.1",
+    "target_scenes": [
+      "travel",
+      "weekend",
+      "commute"
+    ],
+    "typical_combos": [
+      "斜纹风衣 + 双袋衬衫 + 束口工装裤 + 短靴",
+      "衬衫夹克 + 平纹短袖 + 工装裤 + 徒步鞋"
+    ],
+    "counter_examples": [
+      "厚外套和立体袋把侧面撑成同一宽度"
+    ],
+    "break_conditions": [
+      "露出窄鞋头或把立体袋集中给下装"
+    ],
+    "review_notes": [
+      "看走路时裤口与鞋舌是否互相顶住"
+    ],
+    "label": "机能工装"
+  }
+]
