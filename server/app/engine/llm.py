@@ -17,12 +17,16 @@ class Provider:
     name: Literal["openai", "gemini"]
     model: str
     key: str
+    base_url: str = ""
 
 
 def provider() -> Provider | None:
     match os.getenv("WEMUSE_LLM", "").lower().strip():
         case "openai" if key := os.getenv("OPENAI_API_KEY"):
-            return Provider("openai", os.getenv("WEMUSE_OPENAI_MODEL", "gpt-4.1-mini"), key)
+            # Any OpenAI-compatible chat endpoint works, so domestic providers can be swapped in.
+            base_url = os.getenv("WEMUSE_OPENAI_BASE_URL") or "https://api.openai.com/v1"
+            model = os.getenv("WEMUSE_OPENAI_MODEL", "gpt-4.1-mini")
+            return Provider("openai", model, key, base_url.rstrip("/"))
         case "gemini" if key := os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY"):
             return Provider("gemini", os.getenv("WEMUSE_GEMINI_MODEL", "gemini-2.5-flash"), key)
         case _:
@@ -33,7 +37,7 @@ async def ask(config: Provider, prompt: str) -> str:
     async with httpx.AsyncClient(timeout=TIMEOUT_SECONDS) as client:
         if config.name == "openai":
             result = await client.post(
-                "https://api.openai.com/v1/chat/completions",
+                f"{config.base_url}/chat/completions",
                 headers={"Authorization": f"Bearer {config.key}"},
                 json={
                     "model": config.model,

@@ -52,7 +52,7 @@
 
 ## 本地运行 Demo
 
-**无任何外部 API Key 也能完整跑通全流程。** 默认启用本地规则引擎与授权案例排序；如需接入大语言模型作为可选增强，复制 `server/.env.example` 为 `server/.env`，填入 `WEMUSE_LLM=openai|gemini` 及对应密钥，`./dev.sh` 会自动加载（超时自动回落规则引擎）。
+**无任何外部 API Key 也能完整跑通全流程。** 默认使用本地规则引擎；想接自己的大模型 key，见下方「[接入自己的 API Key（可选）](#接入自己的-api-key可选)」。
 
 ### 一键启动（推荐）
 
@@ -84,6 +84,40 @@ npm run dev
 # 前端构建与静态检查
 cd web && npm run build && npm run lint
 ```
+
+### 接入自己的 API Key（可选）
+
+不配任何 key，全部功能照常可用。想让大模型参与进来，按下面三步：
+
+1. 复制配置文件（`server/.env` 已被 `.gitignore` 忽略，不会被提交）：
+
+   ```bash
+   cp server/.env.example server/.env
+   ```
+
+2. 在 `server/.env` 里选一种写法：
+
+   | 服务 | 需要填的变量 |
+   | --- | --- |
+   | OpenAI | `WEMUSE_LLM=openai`<br>`OPENAI_API_KEY=你的 key`<br>`WEMUSE_OPENAI_MODEL=你账号可用的型号` |
+   | Google Gemini | `WEMUSE_LLM=gemini`<br>`GEMINI_API_KEY=你的 key`<br>`WEMUSE_GEMINI_MODEL=你账号可用的型号` |
+   | 兼容 OpenAI 接口的服务（通义千问、DeepSeek、豆包等） | `WEMUSE_LLM=openai`<br>`OPENAI_API_KEY=该服务的 key`<br>`WEMUSE_OPENAI_BASE_URL=该服务的兼容地址`<br>`WEMUSE_OPENAI_MODEL=该服务的型号` |
+
+   兼容地址常见写法：通义千问 `https://dashscope.aliyuncs.com/compatible-mode/v1`，DeepSeek `https://api.deepseek.com/v1`，火山方舟 `https://ark.cn-beijing.volces.com/api/v3`。以各家文档为准。代码里的默认型号只是占位，建议明确写上你要用的型号。
+
+3. 重启 `./dev.sh`，然后确认生效：
+
+   ```bash
+   curl -s localhost:8000/api/health
+   ```
+
+   返回里 `"engine": "llm"` 就是接上了。
+
+**接上之后多了什么。** 坦白说，目前不多：每次生成三套方案时，规则引擎会给每套准备 3 个候选标题，由模型挑出读起来最自然的一个。只有这一处用到模型。单品选择、天气和场合硬约束、整套检查、材质证据、替换和改稿，结果都和不配 key 时一样。这是有意的：规则负责「不能出错」的部分，模型先只碰「说得好不好听」的部分。
+
+**发出去的是什么。** 只发搭配公式和候选标题，这些都是单品库里的文字。不发图片，不发你上传的照片，不发你输入的话，也不发会话 ID。每次生成只请求一次，超时 8 秒。超时、报错或返回格式不对，都会自动改用规则标题，页面不会报错。生成接口返回的 `model.engine` 为 `llm` 时，说明这一批标题是模型挑的。
+
+**注意。** 服务需要支持 JSON 输出（OpenAI 兼容接口里的 `response_format: json_object`）。不支持的话，每次都会退回规则标题，不影响使用。key 只放在 `server/.env`，不要写进前端代码。
 
 ---
 
@@ -140,7 +174,7 @@ WeMuse/
 这是一个早期原型，有几件事要先说清楚：
 
 - **上传图片的解析是启发式的**：没有配置模型 key 时，引擎用取色和分区推测单品，所有结论都会标成「图片推测」，不会冒充看懂了面料。
-- **LLM 适配器只在模拟数据下测过**：`WEMUSE_LLM=openai|gemini` 的路径有超时回落，但没在真实服务上长期跑过。
+- **大模型目前只参与挑标题**：接了 key 之后，模型只从规则给出的候选标题里挑一个，不参与参考图解析和搭配排序；这条路径用模拟接口测过超时和回落，没在真实服务上长期跑过。
 - **单品与案例全是虚构数据**：114 件单品、秀场拆解和 8 张参考图都是为 Demo 自制的，不对应任何真实品牌或真人。
 - **默认 SQLite**：`DATABASE_URL` 可以换成 PostgreSQL，但这条路径没实际连过。
 - `/dev/garments` 是给开发者核对 SVG 单品图的图鉴页，生产构建里也保留了。

@@ -1,5 +1,7 @@
 import asyncio
+import json
 
+import httpx
 import pytest
 
 from app.editorial import deck
@@ -60,3 +62,38 @@ def test_stream_commits_titles_before_publishing(client, generation, monkeypatch
     for look in published:
         assert "落点" in look["title"]
         assert client.get(f"/api/looks/{look['id']}").json() == look
+
+
+@pytest.mark.parametrize(
+    ("base_url", "expected"),
+    [
+        (None, "https://api.openai.com/v1/chat/completions"),
+        ("https://llm.example.test/compatible-mode/v1/", "https://llm.example.test/compatible-mode/v1/chat/completions"),
+    ],
+)
+def test_openai_compatible_base_url(monkeypatch, base_url, expected):
+    monkeypatch.setenv("WEMUSE_LLM", "openai")
+    monkeypatch.setenv("OPENAI_API_KEY", "demo-test")
+    monkeypatch.setenv("WEMUSE_OPENAI_MODEL", "demo-model")
+    if base_url is None:
+        monkeypatch.delenv("WEMUSE_OPENAI_BASE_URL", raising=False)
+    else:
+        monkeypatch.setenv("WEMUSE_OPENAI_BASE_URL", base_url)
+    seen = {}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen["url"] = str(request.url)
+        seen["model"] = json.loads(request.content)["model"]
+        seen["auth"] = request.headers["authorization"]
+        return httpx.Response(200, json={"choices": [{"message": {"content": '{"choices":[0]}'}}]})
+
+    real_client = httpx.AsyncClient
+    monkeypatch.setattr(
+        llm.httpx,
+        "AsyncClient",
+        lambda **kwargs: real_client(transport=httpx.MockTransport(handler), **kwargs),
+    )
+    config = llm.provider()
+    assert config is not None
+    assert asyncio.run(llm.ask(config, "ping")) == '{"choices":[0]}'
+    assert seen == {"url": expected, "model": "demo-model", "auth": "Bearer demo-test"}
