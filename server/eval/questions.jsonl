@@ -1,0 +1,5 @@
+{"id":"gallery","query":"林遥在冬日画展穿了什么","must":[{"scope":"exact","entity_id":"look:study-0","path":"/items/outer/brand_id","expected":"brand:ink"}],"forbid":[],"min_citations":1}
+{"id":"profile","query":"砚灰是什么风格","must":[{"scope":"brand_profile","path":"/brand/id","expected":"brand:ink"}],"forbid":[],"min_citations":1}
+{"id":"workwear","query":"巴恩风怎么穿","must":[{"scope":"topic","path":"/topic/id","expected":"topic:study-0"}],"forbid":[],"min_citations":1}
+{"id":"palette","query":"低对比穿搭怎么搭","must":[{"scope":"topic","path":"/topic/id","expected":"topic:study-1"}],"forbid":[],"min_citations":1}
+{"id":"preppy","query":"学院风怎么穿","must":[{"scope":"topic","path":"/topic/id","expected":"topic:study-2"}],"forbid":[],"min_citations":1}

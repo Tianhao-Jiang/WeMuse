@@ -75,7 +75,7 @@ export function RunProgress({
   const formulaState = phase === "parsing" ? "wait" : phase === "formulas" ? "run" : "ok";
   const lookState = phase === "done" ? "ok" : phase === "looks" ? "run" : "wait";
   return (
-    <ol className="space-y-4 rounded-[20px] border border-hair bg-card px-4 py-4">
+    <ol className="space-y-4 rounded-[2px] border border-hair bg-card px-4 py-4">
       <Step state={parsedState} label={`读取「${sourceLabel}」`}>
         {palette.length > 0 && (
           <div className="mt-2 flex w-40 overflow-hidden rounded-md">
@@ -194,7 +194,7 @@ export function ResultsCarousel({
                     <LookCard look={look} animateIn={animateIn} onApplySuggestion={onApplySuggestion} applying={applyingId === look.id} />
                   </motion.div>
                 ) : (
-                  <motion.div key="skel" exit={{ opacity: 0 }} className="overflow-hidden rounded-[22px] border border-hair bg-card p-4">
+                  <motion.div key="skel" exit={{ opacity: 0 }} className="overflow-hidden rounded-[2px] border border-hair bg-card p-4">
                     <div className="skeleton h-3 w-24 rounded" />
                     <div className="skeleton mt-4 aspect-[4/5] w-full rounded-2xl" />
                     <div className="skeleton mt-4 h-5 w-40 rounded" />

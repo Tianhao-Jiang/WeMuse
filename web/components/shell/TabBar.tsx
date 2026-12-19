@@ -3,14 +3,18 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
-import { Icon, type IconName } from "@/components/ui/Icon";
 
-const TABS: { href: string; label: string; icon: IconName; match: (p: string) => boolean }[] = [
-  { href: "/", label: "今日", icon: "sun", match: (p) => p === "/" },
-  { href: "/explore", label: "探索", icon: "compass", match: (p) => p.startsWith("/explore") },
-  { href: "/create", label: "复刻", icon: "plus", match: (p) => p.startsWith("/create") || p.startsWith("/looks") },
-  { href: "/muse", label: "名片", icon: "card", match: (p) => p.startsWith("/muse") },
-  { href: "/me", label: "我的", icon: "user", match: (p) => p.startsWith("/me") },
+// v2: four flat tabs, a 2px ink rule marks the active one. Legacy tools (复刻 / 名片 / 今日) live under 我的.
+const TABS: { href: string; label: string; en: string; match: (p: string) => boolean }[] = [
+  { href: "/", label: "发现", en: "NOW", match: (p) => p === "/" || p.startsWith("/trends") || p.startsWith("/outfits") || p.startsWith("/people") },
+  { href: "/ask", label: "问搭", en: "ASK", match: (p) => p.startsWith("/ask") },
+  { href: "/brands", label: "品牌", en: "BRANDS", match: (p) => p.startsWith("/brands") },
+  {
+    href: "/me",
+    label: "我的",
+    en: "ME",
+    match: (p) => ["/me", "/create", "/looks", "/muse", "/today", "/explore"].some((x) => p.startsWith(x)),
+  },
 ];
 
 export function TabBar() {
@@ -18,43 +22,29 @@ export function TabBar() {
   return (
     <nav
       aria-label="主导航"
-      className="fixed bottom-0 left-1/2 z-40 w-full max-w-[440px] -translate-x-1/2 border-t border-hair bg-paper/92 backdrop-blur-md pb-[env(safe-area-inset-bottom)]"
+      className="fixed bottom-0 left-1/2 z-40 w-full max-w-[440px] -translate-x-1/2 border-t border-hair bg-paper/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md"
     >
-      <ul className="grid h-[var(--tabbar-h)] grid-cols-[1fr_1fr_auto_1fr_1fr] items-center px-1">
+      <ul className="grid h-[var(--tabbar-h)] grid-cols-4">
         {TABS.map((t) => {
           const active = t.match(pathname);
-          if (t.icon === "plus") {
-            return (
-              <li key={t.href} className="flex justify-center">
-                <Link
-                  href={t.href}
-                  aria-current={active ? "page" : undefined}
-                  className="group mx-1 flex h-11 items-center gap-1 whitespace-nowrap rounded-full bg-ink px-4 text-[13px] font-medium text-paper transition-transform active:scale-95"
-                >
-                  <Icon name="plus" size={14} />
-                  {t.label}
-                </Link>
-              </li>
-            );
-          }
           return (
-            <li key={t.href} className="flex justify-center">
+            <li key={t.href} className="relative">
+              {active && (
+                <motion.span
+                  layoutId="tab-rule"
+                  className="absolute inset-x-5 -top-px h-[2px] bg-ink"
+                  transition={{ duration: 0.18, ease: [0.2, 0, 0, 1] }}
+                />
+              )}
               <Link
                 href={t.href}
                 aria-current={active ? "page" : undefined}
-                className={`relative flex h-12 w-14 flex-col items-center justify-center gap-1 text-[11px] transition-colors ${
-                  active ? "text-ink" : "text-mute hover:text-graphite"
+                className={`flex h-full flex-col items-center justify-center gap-0.5 transition-colors ${
+                  active ? "text-ink" : "text-mute hover:text-ink"
                 }`}
               >
-                {active && (
-                  <motion.span
-                    layoutId="tab-dot"
-                    className="absolute -top-[9px] h-[3px] w-5 rounded-full bg-ink"
-                    transition={{ type: "spring", stiffness: 500, damping: 40 }}
-                  />
-                )}
-                <Icon name={t.icon} size={20} strokeWidth={active ? 1.6 : 1.3} />
-                <span className={active ? "font-medium" : ""}>{t.label}</span>
+                <span className={`text-[13px] ${active ? "font-bold" : "font-medium"}`}>{t.label}</span>
+                <span className="meta text-[9px] tracking-[0.12em]">{t.en}</span>
               </Link>
             </li>
           );

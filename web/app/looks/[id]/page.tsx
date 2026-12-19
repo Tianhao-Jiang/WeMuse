@@ -41,7 +41,7 @@ export default function LookPage() {
     return (
       <div className="px-5 pt-6" aria-busy>
         <div className="skeleton h-3 w-32 rounded" />
-        <div className="skeleton mt-6 aspect-[4/5] w-full rounded-[22px]" />
+        <div className="skeleton mt-6 aspect-[4/5] w-full rounded-[2px]" />
       </div>
     );
   }
@@ -142,7 +142,7 @@ export default function LookPage() {
         <p className="mt-1 font-mono text-[11.5px] text-graphite">{look.formula}</p>
       </section>
 
-      <div className="relative mx-5 mt-4 rounded-[24px] border border-hair bg-card">
+      <div className="relative mx-5 mt-4 rounded-[2px] border border-hair bg-card">
         <LookCollage
           look={look}
           numbered

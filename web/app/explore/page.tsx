@@ -137,7 +137,7 @@ export default function ExplorePage() {
       {data && tab === "learn" && (
         <div className="space-y-4 px-5 pt-6">
           {data.breakdowns.map((b, i) => (
-            <Link key={b.id} href={`/explore/${b.id}`} className="group block overflow-hidden rounded-[22px] border border-hair bg-card">
+            <Link key={b.id} href={`/explore/${b.id}`} className="group block overflow-hidden rounded-[2px] border border-hair bg-card">
               <div className="relative aspect-[16/10] overflow-hidden" style={{ background: b.palette[0] }}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={b.image_url} alt={b.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" onError={(e) => ((e.target as HTMLImageElement).style.display = "none")} />

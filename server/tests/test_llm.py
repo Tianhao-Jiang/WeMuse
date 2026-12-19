@@ -21,7 +21,7 @@ def test_llm_uses_safe_catalog_options_or_rules(monkeypatch, mode):
     monkeypatch.setenv("GEMINI_API_KEY", "demo-test")
     monkeypatch.setattr(llm, "TIMEOUT_SECONDS", 0.02)
 
-    async def ask(config, prompt):
+    async def ask(config, prompt, *, timeout):
         assert config.name == "gemini"
         assert "石墨线条" not in prompt
         if mode == "timeout":
@@ -45,7 +45,7 @@ def test_stream_commits_titles_before_publishing(client, generation, monkeypatch
     monkeypatch.setenv("OPENAI_API_KEY", "demo-test")
     monkeypatch.setenv("WEMUSE_STREAM_DELAY_MS", "2")
 
-    async def ask(config, prompt):
+    async def ask(config, prompt, *, timeout):
         assert config.name == "openai"
         return '{"choices":[2,2,2]}'
 
@@ -97,3 +97,13 @@ def test_openai_compatible_base_url(monkeypatch, base_url, expected):
     assert config is not None
     assert asyncio.run(llm.ask(config, "ping")) == '{"choices":[0]}'
     assert seen == {"url": expected, "model": "demo-model", "auth": "Bearer demo-test"}
+
+
+def test_timeout_override_ignores_bad_values(monkeypatch):
+    from app.engine import llm
+
+    provider = llm.Provider("openai", "m", "")
+    monkeypatch.setenv("WEMUSE_LLM_TIMEOUT", "60s")
+    assert llm.timeout_for(provider, 1.5) == 1.5
+    monkeypatch.setenv("WEMUSE_LLM_TIMEOUT", "5")
+    assert llm.timeout_for(provider, 1.5) == 5.0

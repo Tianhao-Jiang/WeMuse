@@ -1,38 +1,31 @@
-# WeMuse 后端
+# WeMuse v2 后端
 
-## 运行
+在 server 目录中使用 Python 3.12。
 
-在仓库根目录执行。
-
-```sh
-cd server
-/opt/homebrew/Caskroom/miniforge/base/bin/python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
 .venv/bin/uvicorn app.main:app --port 8000
 ```
 
-服务启动后可访问 `/api/health` 和 `/docs`。测试命令为 `.venv/bin/pytest -q`。
-前端用 `X-WeMuse-Session` 传会话 UUID。本地直接调用时也可复用服务下发的会话 cookie。
+复制 [.env.example](.env.example) 为本机的 `.env` 后，可使用 `--env-file .env`。从项目根目录运行 `./dev.sh` 也会加载该文件。无需密钥即可使用搭配、示例问答和手动找款。默认数据库是 `var/wemuse.db`，也可通过 `DATABASE_URL` 配置。详见[使用指南](../docs/GUIDE.md)。
 
-默认数据库为 `server/var/wemuse.db`，上传图片存放在 `server/var/uploads/`。
-`DATABASE_URL` 可指定 SQLite 或 PostgreSQL。支持 JPG、PNG、WebP，单张上限 8 MiB。
+## 可选的图片分类与文字识别
 
-## 目录
+```bash
+.venv/bin/python -m pip install -r requirements-vision.txt
+.venv/bin/python scripts/setup_local_vision.py
+```
 
-- `app/api/` 按资源组织接口，数据契约在 `app/models.py` 和 `../docs/SPEC.md`。
-- `app/db.py` 按会话保存造型版本、交互、记忆及名片。
-- `app/engine/` 负责参考图解析、候选召回、搭配检查、七项排名和解释。
-- `app/data/` 含单品目录、八份风格公约、参考素材索引、滑卡和风格拆解。
-- `tests/` 覆盖种子数据、硬约束、自然语言、记忆生命周期和接口。
+安装脚本下载指定版本的 [CLIP 模型](https://huggingface.co/Xenova/clip-vit-base-patch32)，校验文件并生成分类索引。重启后端后，单品识别可在服务器本地运行。安装步骤需要网络，推理时只读本机文件。未安装或资源繁忙时仍可取色和手选品类。
 
-## 规则引擎
+macOS 上可选用本机 Vision 识别衣身文字。运行 `mkdir -p var` 和 `swiftc scripts/garment_ocr.swift -o var/garment-ocr` 后重启。只展示与当前资料库中唯一品牌规范名匹配的线索。默认资料库为虚构品牌，不能用于真实品牌鉴定。
 
-参考图先用 Pillow 量化色板，再按配色和局部色块推测风格与单品轮廓。图片能支持的材质判断标记为 `image_inferred`。
-引擎先过滤温度、雨雪、面试正式度、排除项和偏好记忆，再按公约与用户风格占比召回。
-稳妥、个性、突破各有权重，替换与修改会复查整套。相同输入和 seed 会选出同样的单品组合，每次请求创建独立造型。
+## 运行测试
 
-SSE 默认事件间隔 350 毫秒，可用 `WEMUSE_STREAM_DELAY_MS` 调整。默认无需外部密钥。
-可用 `WEMUSE_LLM=openai|gemini` 配合相应密钥，从目录规则生成的候选中选择标题。请求超时 8 秒后沿用规则标题。SSE 在首张造型发送前采用已返回的标题。
+```bash
+.venv/bin/pytest -q
+.venv/bin/python -m app.kb.eval
+```
 
-今日推荐使用北京冬季固定天气。资格进度以 Asia/Shanghai 日期计算，演示会话预置三个活跃日。
-在「穿过」或「不适合」互动中提交「材质：袖口过厚，抬手时受限」这样的维度和具体观察，可计入结构化试评。
+视觉依赖未安装时，相关测试会跳过。评测基于 [5 个示例问题](eval/questions.jsonl)。默认使用临时数据库，首次启动时无已发布记录的数据库会载入 [demo](app/data/demo)。单元测试使用独立夹具，不会加载到应用。

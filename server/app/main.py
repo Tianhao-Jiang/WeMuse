@@ -6,11 +6,23 @@ from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from sqlalchemy.orm import Session
 from starlette.exceptions import HTTPException
 
-from app.api import catalog, discovery, looks, me, references
+from app.api import (
+    ask,
+    catalog,
+    discovery,
+    kb,
+    kb_images,
+    looks,
+    me,
+    references,
+    shopping,
+)
 from app.db import VAR, Base, connect
 from app.errors import AppError
+from app.kb.ingest import seed
 
 logger = logging.getLogger(__name__)
 
@@ -21,6 +33,8 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     engine = connect()
     try:
         Base.metadata.create_all(engine)
+        with Session(engine) as db:
+            seed(db)
         app.state.engine = engine
         yield
     finally:
@@ -40,7 +54,9 @@ app.add_middleware(
 def error_response(
     status: int, code: str, message: str, headers: dict | None = None
 ) -> JSONResponse:
-    return JSONResponse({"error": {"code": code, "message": message}}, status, headers=headers)
+    return JSONResponse(
+        {"error": {"code": code, "message": message}}, status, headers=headers
+    )
 
 
 @app.exception_handler(AppError)
@@ -49,7 +65,9 @@ async def app_error(_request: Request, exc: AppError) -> JSONResponse:
 
 
 @app.exception_handler(RequestValidationError)
-async def validation_error(_request: Request, exc: RequestValidationError) -> JSONResponse:
+async def validation_error(
+    _request: Request, exc: RequestValidationError
+) -> JSONResponse:
     position = ".".join(str(part) for part in exc.errors()[0]["loc"][1:])
     message = f"请检查字段「{position}」。" if position else "请检查请求参数。"
     return error_response(422, "validation_error", message)
@@ -70,5 +88,15 @@ async def server_error(_request: Request, exc: Exception) -> JSONResponse:
     return error_response(500, "server_error", "服务暂时无法完成请求，请重试。")
 
 
-for router in (catalog.router, references.router, looks.router, me.router, discovery.router):
+for router in (
+    catalog.router,
+    references.router,
+    looks.router,
+    me.router,
+    discovery.router,
+    kb.router,
+    ask.router,
+    kb_images.router,
+    shopping.router,
+):
     app.include_router(router, prefix="/api")

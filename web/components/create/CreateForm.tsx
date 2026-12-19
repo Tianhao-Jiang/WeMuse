@@ -45,16 +45,18 @@ function RefImage({ r, className = "" }: { r: Reference; className?: string }) {
 export function CreateForm({
   initialRef,
   initialScene,
+  sceneFirst = false,
   onSubmit,
   busy,
 }: {
   initialRef?: string | null;
   initialScene?: Scene | null;
+  sceneFirst?: boolean;
   onSubmit: (input: CreateInput) => void;
   busy: boolean;
 }) {
   const { styleMix, selectedStyles, setMix, setStyles, weather, setWeather, onboarded } = useStore();
-  const [mode, setMode] = useState<"reference" | "scene">(initialScene ? "scene" : "reference");
+  const [mode, setMode] = useState<"reference" | "scene">(initialScene || sceneFirst ? "scene" : "reference");
   const [refs, setRefs] = useState<Reference[] | null>(null);
   const [refId, setRefId] = useState<string | null>(initialRef ?? null);
   const [scene, setScene] = useState<Scene | null>(initialScene ?? null);
@@ -143,7 +145,7 @@ export function CreateForm({
                 }}
               />
               {upload ? (
-                <div className="mt-4 overflow-hidden rounded-[20px] border border-ink bg-card">
+                <div className="mt-4 overflow-hidden rounded-[2px] border border-ink bg-card">
                   <div className="flex gap-3 p-3">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={upload.url} alt="你上传的参考图" className="h-36 w-28 shrink-0 rounded-xl object-cover" />
@@ -197,7 +199,7 @@ export function CreateForm({
               ) : (
                 <button
                   onClick={() => fileRef.current?.click()}
-                  className="group mt-4 flex w-full items-center gap-4 rounded-[20px] border border-dashed border-ink/35 bg-card/60 px-4 py-5 text-left transition-colors hover:border-ink"
+                  className="group mt-4 flex w-full items-center gap-4 rounded-[2px] border border-dashed border-ink/35 bg-card/60 px-4 py-5 text-left transition-colors hover:border-ink"
                 >
                   <span className="grid h-12 w-12 place-items-center rounded-full bg-ink text-paper transition-transform group-active:scale-95">
                     <Icon name="upload" size={20} />

@@ -178,6 +178,7 @@ def item_merit(item: Item, style: StyleKey, tier: Tier, brief: Brief) -> float:
         + 0.13 * focus * (tier == "personal")
         + 0.12 * item.styles.get(brief.primary_style, 0) * (tier == "breakthrough")
         + 0.16 * (item.formality - 3) * (scene == "interview" or brief.formality_boost)
+        + 0.40 * brief.item_priorities.get(item.id, 0)
     )
 
 
@@ -329,6 +330,11 @@ def candidate_pool(
             if explore_focus and style_accent(items, style) is None:
                 continue
             score = measurements(items, style, tier, brief)
+            scene_bonus = (
+                12 * sum(brief.item_priorities.get(item.id, 0) for item in items)
+                if brief.item_priorities
+                else 0
+            )
             reference_score = sum(
                 fidelity.get(item.id, 0) * (2 if item.category == "onepiece" else 1)
                 for item in items
@@ -353,7 +359,10 @@ def candidate_pool(
                     tier=tier,
                     score=score,
                     core_ids=tuple(item.id for item in core),
-                    priority=(reference_score, score.total + randomizer.uniform(-5, 5)),
+                    priority=(
+                        reference_score,
+                        score.total + scene_bonus + randomizer.uniform(-5, 5),
+                    ),
                     brief=brief,
                 )
             )

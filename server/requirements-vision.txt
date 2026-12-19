@@ -1,0 +1,4 @@
+numpy>=1.26,<3
+onnxruntime>=1.18,<2
+# Only needed to build the label vectors during setup.
+tokenizers>=0.20,<1

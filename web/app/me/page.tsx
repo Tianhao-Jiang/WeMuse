@@ -8,6 +8,7 @@ import { useStore } from "@/lib/store";
 import type { Look, Memory, MemoryScope, Progress, SavedState } from "@/lib/types";
 import { SCOPE_LABEL, STYLE_BY_KEY, sortedMix } from "@/lib/taxonomy";
 import { LookCollage } from "@/components/look/LookCollage";
+import { PracticeNotes } from "@/components/v2/Practice";
 import { Icon } from "@/components/ui/Icon";
 import { PageHeader, SectionTitle } from "@/components/ui/Primitives";
 import { toast } from "@/components/ui/Toast";
@@ -133,13 +134,13 @@ export default function MePage() {
 
   return (
     <div className="pb-10">
-      <PageHeader overline={`访客 · ${sid} · 免登录`} title="我的" en="Me">
+      <PageHeader overline={`访客 · ${sid} · 免登录`} title="我的" en="ME">
         <p className="mt-3 text-[13px] leading-relaxed text-graphite">
-          衣橱与照片默认私密，可随时删除或导出。注册是可选的，只在你想跨设备保存时才需要。
+          管理你的练习笔记、收藏和搭配偏好。当前使用访客身份，建议在同一浏览器回看。
         </p>
       </PageHeader>
 
-      <Link href="/muse" className="mx-5 flex items-center gap-4 rounded-[20px] bg-ink px-4 py-4 text-paper">
+      <Link href="/muse" className="mx-5 flex items-center gap-4 rounded-[2px] bg-ink px-4 py-4 text-paper">
         <div className="flex h-14 w-10 shrink-0 flex-col overflow-hidden rounded-md">
           {(styleCard?.palette ?? mix.map(([k]) => STYLE_BY_KEY[k]?.swatch[0])).slice(0, 4).map((c, i) => (
             <span key={i} className="flex-1" style={{ background: c }} />
@@ -154,6 +155,25 @@ export default function MePage() {
         </div>
         <Icon name="chevron-right" size={18} />
       </Link>
+
+      <PracticeNotes />
+
+      <section className="mt-6 px-5">
+        <p className="meta text-mute">TOOLS · 基础工具</p>
+        <div className="mt-2 grid grid-cols-2 gap-2">
+          {[
+            { href: "/create?source=scene", label: "按场合搭一套", sub: "稳妥 / 个性 / 突破三套" },
+            { href: "/today", label: "今天穿什么", sub: "按天气和记忆" },
+            { href: "/explore", label: "编辑拆解", sub: "公式与公约" },
+            { href: "/muse", label: "风格名片", sub: "滑卡选偏好" },
+          ].map((t) => (
+            <Link key={t.href} href={t.href} className="rounded-[2px] border border-hair bg-card px-3 py-3 hover:border-ink">
+              <span className="block text-[13.5px] font-semibold">{t.label} →</span>
+              <span className="mt-0.5 block text-[11.5px] text-mute">{t.sub}</span>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       <section id="memory" className="mt-9 scroll-mt-4">
         <SectionTitle index="01" title="偏好记忆" action={<span className="text-[12px] text-graphite">收藏只算兴趣，不算偏好</span>} />

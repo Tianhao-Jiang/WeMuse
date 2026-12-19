@@ -25,7 +25,7 @@ export const StyleCardView = forwardRef<
   const date = new Date().toLocaleDateString("zh-CN", { year: "numeric", month: "2-digit", day: "2-digit" });
 
   return (
-    <div ref={ref} className="relative min-h-[520px] rounded-[22px] bg-ink text-paper">
+    <div ref={ref} className="relative min-h-[520px] rounded-[2px] bg-ink text-paper">
       {/* palette as a selvedge down the right edge */}
       <div className="absolute inset-y-0 right-0 flex w-5 flex-col overflow-hidden rounded-r-[22px]">
         {card.palette.slice(0, 5).map((c) => (

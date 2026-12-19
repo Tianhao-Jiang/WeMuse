@@ -13,6 +13,7 @@ def client(tmp_path, monkeypatch):
     monkeypatch.setenv("WEMUSE_STREAM_DELAY_MS", "0")
     monkeypatch.delenv("WEMUSE_LLM", raising=False)
     monkeypatch.setattr("app.main.VAR", tmp_path)
+    monkeypatch.setattr("app.kb.ingest.SEED_DIR", tmp_path / "kb")
     monkeypatch.setattr(references, "VAR", tmp_path)
     with TestClient(app, headers={"X-WeMuse-Session": str(uuid4())}) as test_client:
         yield test_client

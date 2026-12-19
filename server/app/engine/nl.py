@@ -45,13 +45,25 @@ SLOT_ALIASES: dict[Slot, tuple[str, ...]] = {
 }
 SCENE_ALIASES = {key: (label,) for key, label in SCENE_LABELS.items()} | {
     "commute": ("通勤", "上班", "办公室", "日常办公"),
-    "date": ("约会", "约见"),
+    "date": ("约会", "约见", "见家长", "相亲"),
     "concert": ("演唱会", "音乐节", "看演出"),
     "interview": ("面试", "求职"),
-    "weekend": ("周末", "休闲", "散步"),
+    "weekend": ("周末", "休闲", "散步", "逛街", "看展", "逛展"),
     "travel": ("旅行", "旅游", "出差", "坐飞机"),
-    "party": ("派对", "聚会", "晚宴"),
-    "campus": ("校园", "上课", "上学"),
+    "party": (
+        "派对",
+        "聚会",
+        "晚宴",
+        "宴会",
+        "婚礼",
+        "婚宴",
+        "喜宴",
+        "年会",
+        "酒会",
+        "晚会",
+        "生日会",
+    ),
+    "campus": ("校园", "上课", "上学", "开学"),
 }
 KEEP = re.compile(r"保留|留着|留住|不动|不要动|别动|别换|不换")
 SWAP = re.compile(r"换成|换一[双件条款套]|换个|换件|换双|换条|换下|换掉|换|改成|改|选")
@@ -137,7 +149,9 @@ def parse_instruction(text: str, look: Look, now: datetime) -> Interpretation:
         color = mention(part, COLORS)
         shape = mention(part, SHAPE_ALIASES)
         material = mention(part, MATERIALS)
-        constraints = [constraint for pattern, constraint in MODIFIERS if re.search(pattern, part)]
+        constraints = [
+            constraint for pattern, constraint in MODIFIERS if re.search(pattern, part)
+        ]
         if scene:
             constraints.append(f"scene:{scene}")
         if color:
@@ -150,7 +164,9 @@ def parse_instruction(text: str, look: Look, now: datetime) -> Interpretation:
             continue
         slots = [in_look(slot) for slot in named_slots(part)]
         if not slots and shape:
-            target = next((slot for slot, shapes in SHAPES.items() if shape in shapes), None)
+            target = next(
+                (slot for slot, shapes in SHAPES.items() if shape in shapes), None
+            )
             if target:
                 slots.append(in_look(target))
         if not slots:
@@ -162,7 +178,9 @@ def parse_instruction(text: str, look: Look, now: datetime) -> Interpretation:
             elif any(rule.startswith(("scene:", "formality:")) for rule in constraints):
                 slots = ["shoes", "outer", "top", "onepiece", "bottom"]
             else:
-                slots = [next(entry.slot for entry in look.items if entry.role == "core")]
+                slots = [
+                    next(entry.slot for entry in look.items if entry.role == "core")
+                ]
             available = [
                 slot
                 for slot in slots
@@ -196,7 +214,9 @@ def satisfies(item: Item, previous: Item, constraints: list[str]) -> bool:
         if kind == "material" and not material_matches(item, value):
             return False
         if kind == "silhouette" and item.silhouette not in (
-            {"relaxed", "oversized", "wide"} if value == "relaxed" else {"fitted", "straight"}
+            {"relaxed", "oversized", "wide"}
+            if value == "relaxed"
+            else {"fitted", "straight"}
         ):
             return False
         if kind in {"formality", "warmth"} and (
@@ -206,14 +226,18 @@ def satisfies(item: Item, previous: Item, constraints: list[str]) -> bool:
         if kind == "sheen":
             old = SHEEN.get(previous.materials.sheen.value)
             new = SHEEN.get(item.materials.sheen.value)
-            if new is None or (old is not None and (new - old) * (1 if value == "up" else -1) < 1):
+            if new is None or (
+                old is not None and (new - old) * (1 if value == "up" else -1) < 1
+            ):
                 return False
             if old is None and new != (2 if value == "up" else 0):
                 return False
     return True
 
 
-def look_brief(look: Look, memories: tuple[Memory, ...], rejected: frozenset[str]) -> Brief:
+def look_brief(
+    look: Look, memories: tuple[Memory, ...], rejected: frozenset[str]
+) -> Brief:
     return Brief(
         context=look.context,
         mix=look.target_style.mix,
@@ -243,7 +267,9 @@ def edit_look(look: Look, interpretation: Interpretation, brief: Brief) -> Modif
     for slot, constraints in pending.items():
         current = next((item for item in items if item.category == slot), None)
         if current is None:
-            raise AppError(409, "slot_unavailable", f"这套搭配没有独立的{SLOT_LABELS[slot]}位置。")
+            raise AppError(
+                409, "slot_unavailable", f"这套搭配没有独立的{SLOT_LABELS[slot]}位置。"
+            )
         if slot in keep:
             raise AppError(
                 409,
@@ -264,7 +290,9 @@ def edit_look(look: Look, interpretation: Interpretation, brief: Brief) -> Modif
                 continue
             options.append((item, report))
         if not options:
-            raise AppError(409, "no_alternative", f"「{current.name}」暂时没有符合改动条件的替代。")
+            raise AppError(
+                409, "no_alternative", f"「{current.name}」暂时没有符合改动条件的替代。"
+            )
         selected, _ = max(
             options,
             key=lambda option: (
@@ -281,11 +309,15 @@ def edit_look(look: Look, interpretation: Interpretation, brief: Brief) -> Modif
             raise AppError(409, "hard_conflict", note.text)
     interpretation = interpretation.model_copy(
         update={
-            "change": [Change(slot=slot, constraints=rules) for slot, rules in pending.items()],
+            "change": [
+                Change(slot=slot, constraints=rules) for slot, rules in pending.items()
+            ],
         }
     )
     return Modified(
         interpretation=interpretation,
         diff=diff,
-        look=make_look(items, core, brief, look.target_style.key, look.tier, parent=look),
+        look=make_look(
+            items, core, brief, look.target_style.key, look.tier, parent=look
+        ),
     )

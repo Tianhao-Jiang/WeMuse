@@ -1,6 +1,6 @@
 from collections.abc import Iterable
 from colorsys import rgb_to_hsv
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from functools import cached_property
 from io import BytesIO
 
@@ -49,6 +49,7 @@ class Brief:
     base_mix: StyleMix | None = None
     minimum_formality: float = 0.0
     minimum_warmth: int | None = None
+    item_priorities: dict[str, float] = field(default_factory=dict)
 
     @property
     def primary_style(self) -> StyleKey:
@@ -79,13 +80,17 @@ class Brief:
         return {
             "scene": self.context.scene,
             "weather": (
-                self.context.weather.model_dump(mode="json") if self.context.weather else None
+                self.context.weather.model_dump(mode="json")
+                if self.context.weather
+                else None
             ),
             "style_mix": self.mix,
             "locked_item_ids": [item.id for item in self.locked],
             "reject_item_ids": sorted(self.rejected),
             "palette": self.reference.palette if self.reference else [],
-            "reference": self.reference.model_dump(mode="json") if self.reference else None,
+            "reference": self.reference.model_dump(mode="json")
+            if self.reference
+            else None,
         }
 
 
@@ -99,7 +104,10 @@ def normalized(mix: StyleMix) -> StyleMix:
 def blend(a: StyleMix, b: StyleMix, a_share: float) -> StyleMix:
     a, b = normalized(a), normalized(b)
     return normalized(
-        {key: a_share * a.get(key, 0.0) + (1 - a_share) * b.get(key, 0.0) for key in STYLES}
+        {
+            key: a_share * a.get(key, 0.0) + (1 - a_share) * b.get(key, 0.0)
+            for key in STYLES
+        }
     )
 
 
@@ -122,7 +130,9 @@ def brief_for(
             else reference.style_mix
         )
     else:
-        mix = supplied_mix or (card.mix if card and source.type in {"today", "muse"} else {})
+        mix = supplied_mix or (
+            card.mix if card and source.type in {"today", "muse"} else {}
+        )
     memories = tuple(memory for memory in memories if affects_recommendation(memory))
     base_mix = normalized(mix)
     exploration_mix = dict.fromkeys(explore_styles(memories), 1.0)
@@ -132,8 +142,12 @@ def brief_for(
             raise AppError(404, "not_found", "目录中没有找到锁定的单品。")
         locked.append(ITEMS[item_id])
     slots = [item.category for item in locked]
-    if len(set(slots)) != len(slots) or ("onepiece" in slots and {"top", "bottom"} & set(slots)):
-        raise AppError(409, "locked_conflict", "锁定位置有重叠。连衣裙会同时占用上装和下装。")
+    if len(set(slots)) != len(slots) or (
+        "onepiece" in slots and {"top", "bottom"} & set(slots)
+    ):
+        raise AppError(
+            409, "locked_conflict", "锁定位置有重叠。连衣裙会同时占用上装和下装。"
+        )
     scene = source.scene
     weather = request.weather
     if source.type == "today":
@@ -159,12 +173,17 @@ def detected(item: Item, hex_value: str | None = None) -> DetectedItem:
         else ReferenceColor(name=item.color.name, hex=item.color.hex)
     )
     attributes = [
-        ReferenceAttribute(attribute=key, value=property_.value, evidence="image_inferred")
+        ReferenceAttribute(
+            attribute=key, value=property_.value, evidence="image_inferred"
+        )
         for key in ("weave", "sheen", "weight", "drape", "structure")
         if (property_ := getattr(item.materials, key)).value is not None
     ]
     return DetectedItem(
-        category=item.category, shape=item.render.shape, color=color, attributes=attributes
+        category=item.category,
+        shape=item.render.shape,
+        color=color,
+        attributes=attributes,
     )
 
 
@@ -250,7 +269,7 @@ def styles_from_palette(palette: list[str]) -> StyleMix:
     return normalized(dict(sorted(scores.items(), key=lambda pair: -pair[1])[:4]))
 
 
-def image_reference(raw: bytes) -> ParsedReference:
+def decode_image(raw: bytes, *, max_side: int) -> Image.Image:
     try:
         with Image.open(BytesIO(raw), formats=sorted(IMAGE_FORMATS)) as source:
             if source.width * source.height > 24_000_000:
@@ -258,16 +277,26 @@ def image_reference(raw: bytes) -> ParsedReference:
             source.verify()
         with Image.open(BytesIO(raw), formats=sorted(IMAGE_FORMATS)) as source:
             image = ImageOps.exif_transpose(source)
-            image.thumbnail((256, 256), Image.Resampling.LANCZOS)
+            image.thumbnail((max_side, max_side), Image.Resampling.LANCZOS)
             rgb = image.convert("RGB")
             if "A" in image.getbands() or "transparency" in image.info:
                 alpha = image.convert("RGBA").getchannel("A")
                 rgb = Image.new("RGB", image.size, "#F3F0EA")
                 rgb.paste(image.convert("RGB"), mask=alpha)
     except Image.DecompressionBombError as exc:
-        raise AppError(413, "image_too_large", "图片像素过多，请缩小后再上传。") from exc
+        raise AppError(
+            413, "image_too_large", "图片像素过多，请缩小后再上传。"
+        ) from exc
     except (OSError, SyntaxError, ValueError) as exc:
-        raise AppError(415, "invalid_image", "请上传能打开的 JPG、PNG 或 WebP 图片。") from exc
+        raise AppError(
+            415, "invalid_image", "请上传能打开的 JPG、PNG 或 WebP 图片。"
+        ) from exc
+    rgb.info.clear()
+    return rgb
+
+
+def image_reference(raw: bytes) -> ParsedReference:
+    rgb = decode_image(raw, max_side=256)
     palette = quantized_palette(rgb)
     mix = styles_from_palette(palette)
     style = max(mix, key=mix.__getitem__)
@@ -286,7 +315,8 @@ def image_reference(raw: bytes) -> ParsedReference:
             BY_SLOT[category],
             key=lambda candidate: (
                 candidate.styles.get(style, 0)
-                - 0.30 * sum(abs(a - b) for a, b in zip(hsv(candidate.color.hex), region_hsv))
+                - 0.30
+                * sum(abs(a - b) for a, b in zip(hsv(candidate.color.hex), region_hsv))
             ),
         )
         items.append(detected(item, color))

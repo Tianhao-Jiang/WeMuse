@@ -1,15 +1,14 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource/instrument-serif/400.css";
-import "@fontsource/instrument-serif/400-italic.css";
-import "@fontsource-variable/inter";
+import "@fontsource-variable/space-grotesk";
 import "@fontsource-variable/jetbrains-mono";
-import "@fontsource/noto-serif-sc/600.css";
+import "@fontsource/noto-sans-sc/chinese-simplified-500.css";
+import "@fontsource/noto-sans-sc/chinese-simplified-700.css";
 import "./globals.css";
 import { AppShell } from "@/components/shell/AppShell";
 
 export const metadata: Metadata = {
-  title: "WeMuse · 穿搭复刻",
-  description: "从一张参考图或一个场景出发，得到稳妥、个性、突破三套能解释、能替换的搭配。",
+  title: "WeMuse · 学搭配，找灵感",
+  description: "比较穿法，按场合搭配，拍下喜欢的衣服找相似款。体验造型与品牌示例。",
   applicationName: "WeMuse",
 };
 
@@ -17,13 +16,13 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#f3f0ea",
+  themeColor: "#fafafa",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="zh-CN">
-      <body className="grain">
+      <body>
         <AppShell>{children}</AppShell>
       </body>
     </html>

@@ -53,7 +53,7 @@ export function LookCard({
   const sugFrom = sug ? itemById(look, sug.from_id) : undefined;
 
   return (
-    <article className="overflow-hidden rounded-[22px] border border-hair bg-card">
+    <article className="overflow-hidden rounded-[2px] border border-hair bg-card">
       <div className="flex items-center justify-between px-4 pb-1 pt-4">
         <TierMark tier={look.tier} />
         <CheckBadge status={look.check.status} compact />

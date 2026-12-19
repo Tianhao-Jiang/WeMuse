@@ -5,7 +5,7 @@ import { Icon, type IconName } from "./Icon";
 
 type BtnProps = {
   children: React.ReactNode;
-  variant?: "ink" | "ghost" | "line" | "lacquer";
+  variant?: "ink" | "ghost" | "line" | "lacquer" | "accent";
   size?: "sm" | "md" | "lg";
   icon?: IconName;
   iconRight?: IconName;
@@ -15,14 +15,15 @@ type BtnProps = {
 
 const VARIANT = {
   ink: "bg-ink text-paper hover:bg-ink-2 disabled:bg-ink/30",
-  lacquer: "bg-lacquer text-paper hover:brightness-110 disabled:opacity-40",
-  line: "border border-ink/80 text-ink hover:bg-ink hover:text-paper disabled:opacity-40",
+  lacquer: "bg-lacquer text-white hover:brightness-110 disabled:opacity-40",
+  accent: "bg-accent text-white hover:brightness-110 disabled:opacity-40",
+  line: "border border-ink text-ink hover:bg-ink hover:text-paper disabled:opacity-40",
   ghost: "text-ink hover:bg-ink/5 disabled:opacity-40",
 };
 const SIZE = { sm: "hit relative h-9 px-3.5 text-[13px] gap-1.5", md: "h-11 px-5 text-[14px] gap-2", lg: "h-[52px] px-6 text-[15px] gap-2" };
 
 export function Button({ children, variant = "ink", size = "md", icon, iconRight, className = "", href, ...rest }: BtnProps) {
-  const cls = `inline-flex select-none items-center justify-center rounded-full font-medium transition-[background,color,transform,filter] duration-200 active:scale-[0.97] disabled:pointer-events-none ${VARIANT[variant]} ${SIZE[size]} ${className}`;
+  const cls = `inline-flex select-none items-center justify-center rounded-[2px] font-semibold tracking-[-0.01em] transition-[background,color,transform,filter] duration-150 active:scale-[0.98] disabled:pointer-events-none ${VARIANT[variant]} ${SIZE[size]} ${className}`;
   const inner = (
     <>
       {icon && <Icon name={icon} size={size === "sm" ? 15 : 17} />}
@@ -59,8 +60,8 @@ export function Chip({
       type="button"
       onClick={onClick}
       aria-pressed={active}
-      className={`hit relative inline-flex h-9 items-center gap-1.5 whitespace-nowrap rounded-full border px-3.5 text-[13px] transition-colors duration-200 ${
-        active ? "border-ink bg-ink text-paper" : "border-hair-2 text-ink hover:border-ink/60"
+      className={`hit relative inline-flex h-8 items-center gap-1.5 whitespace-nowrap rounded-[2px] border px-3 text-[12.5px] font-medium transition-colors duration-150 ${
+        active ? "border-ink bg-ink text-paper" : "border-hair bg-card text-ink hover:border-ink"
       } ${className}`}
       {...rest}
     >
@@ -89,8 +90,8 @@ export function PageHeader({
         {right}
       </div>
       <h1 className="mt-4 flex items-baseline gap-3">
-        <span className="cn-title text-[30px] leading-[1.1]">{title}</span>
-        {en && <span className="display text-[26px] italic text-graphite">{en}</span>}
+        <span className="cn-title text-[28px] leading-[1.1]">{title}</span>
+        {en && <span className="brandmark text-[13px] text-mute">{en}</span>}
       </h1>
       {children}
     </header>
@@ -115,7 +116,7 @@ export function SectionTitle({ index, title, action }: { index?: string; title: 
 
 export function ErrorState({ message, onRetry }: { message: string; onRetry?: () => void }) {
   return (
-    <div className="mx-5 rounded-2xl border border-dashed border-hair-2 px-5 py-8 text-center">
+    <div className="mx-5 rounded-[2px] border border-dashed border-hair-2 px-5 py-8 text-center">
       <p className="eyebrow mb-2">暂时没连上</p>
       <p className="text-[14px] leading-relaxed text-graphite">{message}</p>
       {onRetry && (

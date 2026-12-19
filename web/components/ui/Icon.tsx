@@ -3,7 +3,7 @@ export type IconName =
   | "sun" | "compass" | "plus" | "card" | "user" | "lock" | "unlock" | "swap" | "arrow-right"
   | "arrow-left" | "close" | "heart" | "heart-fill" | "calendar" | "check" | "upload" | "sparkle"
   | "chevron-down" | "chevron-right" | "refresh" | "send" | "download" | "edit" | "x-mark" | "arrow-up"
-  | "image" | "trash" | "info";
+  | "camera" | "image" | "trash" | "info";
 
 const P: Record<IconName, React.ReactNode> = {
   sun: (<><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" /></>),
@@ -31,6 +31,7 @@ const P: Record<IconName, React.ReactNode> = {
   send: <path d="M4.5 12h14M13 6.5l5.5 5.5-5.5 5.5" />,
   download: (<><path d="M12 4.5v11M7.5 11L12 15.5 16.5 11" /><path d="M4.5 19.5h15" /></>),
   edit: <path d="M5 19l1-4L15.5 5.5l3 3L9 18zM13.5 7.5l3 3" />,
+  camera: (<><path d="M3 8h4l1.8-3h6.4L17 8h4v12H3z" /><circle cx="12" cy="13.5" r="3.6" /></>),
   image: (<><rect x="4" y="4.5" width="16" height="15" rx="1.2" /><circle cx="9" cy="9.5" r="1.6" /><path d="M4.5 17l4.5-4.5 3.5 3.5 2.5-2.5 4.5 4.5" /></>),
   trash: <path d="M5 7h14M10 7V5h4v2M7 7l1 12.5h8L17 7" />,
   info: (<><circle cx="12" cy="12" r="9" /><path d="M12 11v5.5M12 7.8v.4" /></>),

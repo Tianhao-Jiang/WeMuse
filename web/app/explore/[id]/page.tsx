@@ -27,7 +27,7 @@ export default function BreakdownPage() {
   }, [id]);
 
   if (error) return <div className="pt-16"><ErrorState message={error} /></div>;
-  if (!b) return <div className="skeleton m-5 aspect-[4/5] rounded-[22px]" />;
+  if (!b) return <div className="skeleton m-5 aspect-[4/5] rounded-[2px]" />;
 
   return (
     <article className="pb-10">
@@ -79,7 +79,7 @@ export default function BreakdownPage() {
 
       <section className="mt-8 px-5">
         <p className="eyebrow mb-3">用平价单品学这套</p>
-        <a href={`/looks/${b.look.id}`} className="block overflow-hidden rounded-[22px] border border-hair bg-card">
+        <a href={`/looks/${b.look.id}`} className="block overflow-hidden rounded-[2px] border border-hair bg-card">
           <LookCollage look={b.look} numbered className="mx-auto w-[86%]" />
           <div className="border-t border-hair px-4 py-3">
             <p className="text-[14px] font-medium">{b.look.title}</p>

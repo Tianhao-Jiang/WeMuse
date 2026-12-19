@@ -1,6 +1,6 @@
 # REVIEW.md — 代码终审红线清单
 
-供 Claude Code `/code-review` 与 Antigravity 审阅使用。按严重度排序，命中「阻断」必须修复后才能合并。
+按严重度排序，命中「阻断」必须修复后才能合并。
 
 ## 阻断（Blocker）
 - [ ] 提交了密钥、`.env`、cookie、二维码、非自有版权的图片、真人照片或品牌 logo。

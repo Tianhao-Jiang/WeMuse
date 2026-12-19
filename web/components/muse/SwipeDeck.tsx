@@ -51,7 +51,7 @@ function TopCard({ card, onVote, exitTo }: { card: MuseCard; onVote: (v: Vote) =
       initial={{ scale: 0.96, opacity: 0.6 }}
       animate={{ scale: 1, opacity: 1 }}
     >
-      <article className="relative flex h-full flex-col overflow-hidden rounded-[26px] border border-hair bg-card shadow-[0_24px_50px_-30px_rgba(20,20,20,0.45)]">
+      <article className="relative flex h-full flex-col overflow-hidden rounded-[2px] border border-hair bg-card shadow-[0_24px_50px_-30px_rgba(20,20,20,0.45)]">
         <Stamp label="喜欢" opacity={like} className="left-5 top-6 -rotate-12 border-ink text-ink" />
         <Stamp label="不喜欢" opacity={nope} className="right-5 top-6 rotate-12 border-graphite text-graphite" />
         <Stamp label="想试试" opacity={tryO} className="bottom-28 left-1/2 -translate-x-1/2 border-lacquer text-lacquer" />
@@ -142,7 +142,7 @@ export function SwipeDeck({ cards, onComplete }: { cards: MuseCard[]; onComplete
               <div
                 key={c.id}
                 aria-hidden
-                className="absolute inset-0 rounded-[26px] border border-hair bg-card transition-transform duration-300"
+                className="absolute inset-0 rounded-[2px] border border-hair bg-card transition-transform duration-300"
                 style={{ transform: `translateY(${depth * 10}px) scale(${1 - depth * 0.04})`, opacity: 1 - depth * 0.25 }}
               />
             );

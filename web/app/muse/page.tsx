@@ -127,7 +127,7 @@ export default function MusePage() {
             ) : deck ? (
               <SwipeDeck cards={deck} onComplete={complete} />
             ) : (
-              <div className="mx-5 skeleton h-[60dvh] rounded-[26px]" />
+              <div className="mx-5 skeleton h-[60dvh] rounded-[2px]" />
             )}
           </motion.section>
         )}

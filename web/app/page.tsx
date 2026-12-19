@@ -1,218 +1,221 @@
 "use client";
 
-import { AnimatePresence, motion } from "framer-motion";
 import Link from "next/link";
-import { useCallback, useEffect, useState } from "react";
-import { api } from "@/lib/api";
-import { useStore } from "@/lib/store";
-import type { Memory, TodayResponse } from "@/lib/types";
-import { SCENE_LABEL, SCOPE_LABEL, cityLabel } from "@/lib/taxonomy";
-import { LookCollage } from "@/components/look/LookCollage";
-import { SaveBar } from "@/components/look/SaveBar";
-import { CheckBadge } from "@/components/ui/Badges";
+import { useRouter } from "next/navigation";
+import { Suspense, useCallback, useEffect, useState } from "react";
+import { kb, slugOf } from "@/lib/kb-api";
+import type { FeedResponse } from "@/lib/kb-types";
+import { axisLabel, formatDate, sceneLabel } from "@/lib/kb-labels";
+import { ErrorState } from "@/components/ui/Primitives";
+import { ColorPoster } from "@/components/v2/ColorPoster";
+import { GradeBadge } from "@/components/v2/Evidence";
+import { LookTile } from "@/components/v2/LookTile";
+import { BrandChip } from "@/components/v2/BrandBits";
+import { MoreLink, SectionHead, Skel } from "@/components/v2/Bits";
+import { TopicTile } from "@/components/v2/blocks/Answer";
+import { Practice } from "@/components/v2/Practice";
 import { Icon } from "@/components/ui/Icon";
-import { Button, ErrorState } from "@/components/ui/Primitives";
-import { toast } from "@/components/ui/Toast";
-
-const QUICK = ["今天不想穿黑色", "今天要见客户", "想暖和一点", "想试试复古"];
+import { AskBox } from "@/components/v2/AskBox";
 
 function dateLine() {
   const d = new Date();
-  const wk = "日一二三四五六"[d.getDay()];
-  return `${d.getMonth() + 1}月${d.getDate()}日 · 周${wk}`;
+  const wk = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"][d.getDay()];
+  return `${String(d.getMonth() + 1).padStart(2, "0")}.${String(d.getDate()).padStart(2, "0")} ${wk}`;
 }
 
-export default function TodayPage() {
-  const { onboarded, styleCard } = useStore();
-  const [seed, setSeed] = useState(0);
-  const [data, setData] = useState<TodayResponse | null>(null);
+export default function DiscoverPage() {
+  const router = useRouter();
+  const [data, setData] = useState<FeedResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [memText, setMemText] = useState("");
-  const [memBusy, setMemBusy] = useState(false);
-  const [lastMemory, setLastMemory] = useState<Memory | null>(null);
 
-  const load = useCallback((s: number) => {
-    setLoading(true);
+  const load = useCallback(() => {
     setError(null);
-    api
-      .today(s)
+    kb.feed()
       .then(setData)
-      .catch((e) => setError((e as Error).message))
-      .finally(() => setLoading(false));
+      .catch((e) => setError((e as Error).message));
   }, []);
+  useEffect(load, [load]);
 
-  useEffect(() => load(seed), [load, seed]);
-
-  async function addMemory(text: string) {
-    const t = text.trim();
-    if (!t || memBusy) return;
-    setMemBusy(true);
-    try {
-      const m = await api.addMemory(t);
-      setLastMemory(m);
-      setMemText("");
-      toast(`记住了 · ${SCOPE_LABEL[m.scope].label}`);
-      load(seed);
-    } catch (e) {
-      toast((e as Error).message, "lacquer");
-    } finally {
-      setMemBusy(false);
-    }
-  }
+  const ask = (q: string) => router.push(`/ask?q=${encodeURIComponent(q)}`);
+  // Lead with a look whose brands are actually sourced; an unattributed look makes a weak first impression.
+  const hero = data ? ([data.hero, ...data.looks].find((l) => l && l.brands.length > 0) ?? data.hero ?? data.looks[0] ?? null) : null;
+  const rest = (data?.looks ?? []).filter((l) => l.id !== hero?.id);
 
   return (
-    <div className="pb-6">
-      <header className="px-5 pt-[max(18px,env(safe-area-inset-top))]">
+    <div className="pb-10">
+      <header className="px-5 pb-4 pt-[max(18px,env(safe-area-inset-top))]">
         <div className="flex items-center justify-between">
-          <span className="display text-[26px] italic leading-none">WeMuse</span>
-          <span className="eyebrow">{dateLine()}</span>
-        </div>
-        <div className="mt-8 flex items-end justify-between gap-4">
-          <h1 className="cn-title text-[34px] leading-[1.1]">
-            今天
-            <br />
-            穿什么
-          </h1>
-          <div className="pb-1 text-right">
-            <p className="display text-[44px] leading-none tnum">{data ? `${data.weather.temp_c}°` : "—"}</p>
-            <p className="mt-1 text-[12px] text-graphite">{data ? `${cityLabel(data.weather.city)} · ${data.weather.label}` : "读取天气"}</p>
-          </div>
+          <span className="brandmark text-[22px]">WEMUSE.</span>
+          <span className="meta text-mute">{dateLine()}</span>
         </div>
       </header>
 
-      {!onboarded && (
-        <Link href="/onboarding?next=/" className="mx-5 mt-6 flex items-center justify-between rounded-2xl bg-ink px-4 py-3.5 text-paper">
-          <span>
-            <span className="block text-[14px] font-medium">先花 30 秒，告诉我们你的风格占比</span>
-            <span className="mt-0.5 block text-[12px] text-paper/65">不做问卷，只拖滑杆</span>
-          </span>
-          <Icon name="arrow-right" size={18} />
-        </Link>
+      <nav aria-label="搭配与找款" className="mx-5 grid grid-cols-3 divide-x divide-hair border-y border-hair">
+        {([
+          ["/create?source=scene", "calendar", "按场合搭"],
+          ["/scan?intent=style", "image", "拍照学搭配"],
+          ["/scan", "camera", "拍照找款"],
+        ] as const).map(([href, icon, label]) => (
+          <Link key={href} href={href} className="my-2 flex min-h-14 flex-col items-center justify-center gap-1 text-[13px] font-medium hover:bg-accent-soft">
+            <Icon name={icon} size={21} />{label}
+          </Link>
+        ))}
+      </nav>
+      <Suspense fallback={<div className="mx-5 mt-6 h-80 bg-paper-2" />}>
+        <Practice />
+      </Suspense>
+
+      <section className="mx-5 mt-7">
+        <h2 className="cn-title mb-3 text-lg">有具体的问题？</h2>
+        <AskBox compact placeholder="问穿法、场合或示例品牌" onSubmit={ask} />
+      </section>
+
+      <div className="no-scrollbar mt-3 flex gap-1.5 overflow-x-auto px-5 pb-1">
+        {(data?.hot_queries ?? []).map((h) => (
+          <button
+            key={h.query}
+            onClick={() => ask(h.query)}
+            className="flex min-h-10 shrink-0 items-center rounded-[2px] border border-hair bg-card px-3 text-[12px] font-medium hover:border-ink"
+          >
+            <span className="mr-1 text-accent">#</span>
+            {h.label}
+          </button>
+        ))}
+        {!data && !error && [0, 1, 2].map((i) => <Skel key={i} className="h-8 w-28 shrink-0" />)}
+      </div>
+
+      {error && (
+        <div className="mt-8">
+          <ErrorState message={error} onRetry={load} />
+        </div>
       )}
 
-      <section className="mt-6 px-5">
-        <div className="overflow-hidden rounded-[24px] border border-hair bg-card">
-          <div className="flex items-center justify-between px-4 pt-4">
-            <p className="eyebrow min-w-0 flex-1 truncate pr-2">
-              今日推荐 {data?.scene_hint ? `· ${SCENE_LABEL[data.scene_hint]}` : ""} {styleCard ? `· 按「${styleCard.name}」` : ""}
-            </p>
-            {data && <CheckBadge status={data.look.check.status} compact />}
-          </div>
-          {error ? (
-            <div className="py-6">
-              <ErrorState message={error} onRetry={() => load(seed)} />
-            </div>
-          ) : !data ? (
-            <div className="p-4">
-              <div className="skeleton aspect-[4/5] w-full rounded-2xl" />
-            </div>
-          ) : (
-            <AnimatePresence mode="wait">
-              <motion.div key={data.look.id} initial={{ opacity: 0 }} animate={{ opacity: loading ? 0.5 : 1 }} exit={{ opacity: 0 }}>
-                <LookCollage look={data.look} animateIn numbered className="mx-auto w-[90%]" />
-                <div className="px-4 pb-4">
-                  <h2 className="cn-title text-[21px] leading-snug">{data.look.title}</h2>
-                  <p className="mt-1.5 font-mono text-[11.5px] leading-relaxed text-graphite">{data.look.formula}</p>
-                  <ol className="mt-4 space-y-2.5 border-t border-hair pt-4">
-                    {data.reasons.map((r, i) => (
-                      <li key={i} className="grid grid-cols-[22px_1fr] text-[13px] leading-relaxed">
-                        <span className="font-mono text-[10.5px] leading-[1.9] text-mute">{String(i + 1).padStart(2, "0")}</span>
-                        <span>{r}</span>
-                      </li>
-                    ))}
-                  </ol>
-                  {data.memories_applied.length > 0 && (
-                    <div className="mt-3 flex flex-wrap gap-1.5">
-                      {data.memories_applied.map((m) => (
-                        <span key={m.id} className="rounded-full bg-paper-2 px-2.5 py-0.5 text-[11.5px] text-graphite">
-                          已遵守：{m.text}
-                        </span>
-                      ))}
-                    </div>
-                  )}
-                  <div className="mt-4">
-                    <SaveBar lookId={data.look.id} compact />
-                  </div>
-                  <div className="mt-2 grid grid-cols-2 gap-2">
-                    <Button variant="line" icon="refresh" onClick={() => setSeed((s) => s + 1)} disabled={loading}>
-                      换一套
-                    </Button>
-                    <Button href={`/looks/${data.look.id}`} iconRight="arrow-right">
-                      去调整
-                    </Button>
-                  </div>
-                </div>
-              </motion.div>
-            </AnimatePresence>
-          )}
+      {!data && !error && (
+        <div className="mt-8 space-y-3 px-5">
+          <Skel className="aspect-[4/3.4] w-full" />
+          <Skel className="h-5 w-2/3" />
         </div>
-      </section>
+      )}
 
-      <section className="mt-6 px-5">
-        <form
-          onSubmit={(e) => {
-            e.preventDefault();
-            addMemory(memText);
-          }}
-          className="rounded-2xl border border-hair bg-card p-4"
-        >
-          <label htmlFor="today-memory" className="eyebrow">
-            今天有什么讲究
-          </label>
-          <div className="mt-2.5 flex gap-2">
-            <input
-              id="today-memory"
-              value={memText}
-              onChange={(e) => setMemText(e.target.value)}
-              placeholder="例如：今天不想穿黑色"
-              className="h-11 min-w-0 flex-1 rounded-full border border-hair-2 bg-paper px-4 text-[14px] outline-none placeholder:text-mute focus:border-ink"
+      {hero && (
+        <section className="mt-8">
+          <SectionHead kicker="ARCHIVE · 虚构造型示例" />
+          <Link href={`/outfits/${encodeURIComponent(slugOf(hero.id))}`} className="group mt-2 block px-5">
+            <ColorPoster
+              swatches={hero.swatches}
+              headline={hero.person_label}
+              kicker={[formatDate(hero.date), hero.event_label].filter(Boolean).join(" · ")}
+              meta={hero.brands.map((b) => b.label).join(" · ") || "品牌待证实"}
+              badge={<GradeBadge grade={hero.verification} onDark />}
+              size="lg"
+              className="aspect-[4/3.6]"
             />
-            <button type="submit" disabled={!memText.trim() || memBusy} aria-label="记住" className="grid h-11 w-11 place-items-center rounded-full bg-ink text-paper disabled:bg-ink/25">
-              <Icon name="arrow-up" size={18} />
-            </button>
-          </div>
-          <div className="no-scrollbar -mx-4 mt-2.5 flex gap-1.5 overflow-x-auto px-4">
-            {QUICK.map((q) => (
-              <button key={q} type="button" onClick={() => addMemory(q)} disabled={memBusy} className="hit relative h-8 shrink-0 rounded-full border border-hair-2 px-3 text-[12px] text-ink-2 hover:border-ink">
-                {q}
-              </button>
+            <div className="mt-3 flex items-start justify-between gap-3">
+              <div className="min-w-0">
+                <p className="text-[17px] font-bold leading-snug group-hover:underline">{hero.title}</p>
+                <p className="mt-1 text-[12px] text-mute">
+                  {[sceneLabel(hero.scene), ...hero.style_tags.slice(0, 2).map(axisLabel)].filter(Boolean).join(" · ")}
+                </p>
+              </div>
+              <span className="mt-0.5 shrink-0 rounded-[2px] bg-ink px-3 py-1.5 text-[12px] font-semibold text-white">拆这套 →</span>
+            </div>
+          </Link>
+        </section>
+      )}
+
+      {rest.length > 0 && (
+        <section className="mt-10">
+          <SectionHead kicker="LOOKS · 造型精选" title="示例造型" action={<MoreLink href="/outfits">全部</MoreLink>} />
+          <div className="mt-3 grid grid-cols-2 gap-x-3 gap-y-5 px-5">
+            {rest.slice(0, 6).map((l) => (
+              <LookTile key={l.id} look={l} />
             ))}
           </div>
-          {lastMemory && (
-            <p className="mt-3 text-[12px] leading-relaxed text-graphite">
-              「{lastMemory.text}」记为<span className="text-ink">{SCOPE_LABEL[lastMemory.scope].label}</span>（{SCOPE_LABEL[lastMemory.scope].hint}）。
-              <Link href="/me#memory" className="ml-1 underline underline-offset-2">
-                不对？去纠正
+        </section>
+      )}
+
+      {data && data.topics.length > 0 && (
+        <section className="mt-10">
+          <SectionHead kicker="TRENDS · 本季话题" title="现在流行什么" action={<MoreLink href="/topics">全部</MoreLink>} />
+          <div className="no-scrollbar mt-3 flex snap-x-mandatory gap-3 overflow-x-auto px-5 pb-1">
+            {data.topics.map((t) => (
+              <div key={t.id} className="w-[78%] shrink-0 snap-start">
+                <TopicTile t={t} />
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {data && data.people.length > 0 && (
+        <section className="mt-10">
+          <SectionHead kicker="PEOPLE · 人物" title="按人找造型" />
+          <div className="no-scrollbar mt-3 flex gap-2 overflow-x-auto px-5 pb-1">
+            {[...data.people].filter((p) => p.look_count > 0).sort((a, b) => b.look_count - a.look_count).map((p) => (
+              <Link
+                key={p.id}
+                href={`/people/${encodeURIComponent(slugOf(p.id))}`}
+                className="flex h-[118px] w-[112px] shrink-0 flex-col justify-between rounded-[2px] bg-night p-3 text-white hover:bg-night-2"
+              >
+                <span className="meta text-white/50">{p.group?.label ?? (p.entity_kind === "group" ? "GROUP" : "SOLO")}</span>
+                <span>
+                  <span className={`brandmark block leading-[0.95] ${p.name.length > 8 ? "text-[13px]" : p.name.length > 6 ? "text-[15px]" : "text-[17px]"}`}>{p.name}</span>
+                  {p.name_zh && <span className="mt-1 block truncate text-[11px] text-white/70">{p.name_zh}</span>}
+                  <span className="meta mt-1 block text-white/50">{p.look_count} LOOKS</span>
+                </span>
               </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {data && data.brands.length > 0 && (
+        <section className="mt-10">
+          <SectionHead kicker="BRANDS · 品牌" title="示例品牌" action={<MoreLink href="/brands">品牌库</MoreLink>} />
+          <div className="no-scrollbar mt-3 flex gap-2 overflow-x-auto px-5 pb-1">
+            {data.brands.map((b) => (
+              <BrandChip key={b.id} brand={b} />
+            ))}
+          </div>
+        </section>
+      )}
+
+      {data && (
+        <section className="mt-10 px-5">
+          <p className="meta text-mute">INDEX · 库内提及</p>
+          {data.trends.coverage === "ready" && data.trends.cards.length > 0 ? (
+            <ol className="mt-2 border-t border-ink">
+              {data.trends.cards.slice(0, 8).map((c, i) => (
+                <li key={c.id} className="grid grid-cols-[28px_minmax(0,1fr)_auto] items-center border-b border-hair py-2.5">
+                  <span className="meta text-mute">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="truncate text-[13.5px] font-semibold">{c.label}</span>
+                  <span className={`meta ${c.metric.state === "rising" ? "text-accent" : "text-mute"}`}>
+                    {c.metric.state === "new" ? "NEW" : c.metric.growth_pct !== null ? `${c.metric.growth_pct > 0 ? "+" : ""}${Math.round(c.metric.growth_pct)}%` : "—"}
+                  </span>
+                </li>
+              ))}
+            </ol>
+          ) : (
+            <p className="mt-2 border-t border-hair pt-2.5 text-[12.5px] leading-relaxed text-mute">
+              示例数量较少，暂不展示趋势榜。可以从上面的穿法和话题开始。
             </p>
           )}
-        </form>
-      </section>
+        </section>
+      )}
 
-      <section className="mt-8 px-5">
-        <p className="eyebrow mb-3">另外两种开始方式</p>
-        <ul className="divide-y divide-hair border-y border-hair">
+      <section className="mt-10 px-5">
+        <p className="meta text-mute">TOOLS · 基础工具</p>
+        <div className="mt-2 grid grid-cols-3 gap-2">
           {[
-            { href: "/create", no: "01", t: "为我复刻", en: "Recreate", d: "一张参考图或一个场合，三套方案" },
-            { href: "/muse", no: "02", t: "风格名片", en: "Muse Card", d: "滑 10 张，认识自己的风格" },
-            { href: "/explore", no: "03", t: "学秀场", en: "Explore", d: "编辑周选、热榜与拆解" },
-          ].map((e) => (
-            <li key={e.href}>
-              <Link href={e.href} className="group flex items-center gap-4 py-4">
-                <span className="font-mono text-[11px] text-mute">{e.no}</span>
-                <span className="flex-1">
-                  <span className="flex items-baseline gap-2">
-                    <span className="cn-title text-[18px]">{e.t}</span>
-                    <span className="display text-[17px] italic text-graphite">{e.en}</span>
-                  </span>
-                  <span className="mt-0.5 block text-[12.5px] text-graphite">{e.d}</span>
-                </span>
-                <Icon name="arrow-right" size={18} className="transition-transform group-hover:translate-x-1" />
-              </Link>
-            </li>
+            { href: "/create?source=scene", label: "选场合" },
+            { href: "/muse", label: "风格名片" },
+            { href: "/today", label: "今天穿什么" },
+          ].map((t) => (
+            <Link key={t.href} href={t.href} className="rounded-[2px] border border-hair bg-card px-3 py-3 text-[12.5px] font-semibold hover:border-ink">
+              {t.label} →
+            </Link>
           ))}
-        </ul>
+        </div>
       </section>
     </div>
   );

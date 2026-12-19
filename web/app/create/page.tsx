@@ -2,6 +2,7 @@
 
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useCallback, useEffect, useRef, useState } from "react";
+import { lessons } from "@/lib/practice";
 import { api } from "@/lib/api";
 import { useStore } from "@/lib/store";
 import type { GenerateRequest, Look, Scene } from "@/lib/types";
@@ -107,15 +108,29 @@ function CreatePage() {
     [styleMix, weather],
   );
 
-  // Entry from the style card ("按名片生成") starts immediately.
+  // Both direct entries come from explicit actions. Ignore unknown references.
+  const source = params.get("source");
+  const lesson = lessons.find(l => l.id === params.get("lesson"));
+  const example = lesson?.examples.find(e => "ref_" + e.photo === params.get("ref"));
   useEffect(() => {
-    if (autoStarted.current) return;
-    if (params.get("source") === "muse") {
+    if (autoStarted.current || (source !== "muse" && !(source === "practice" && example))) return;
+    // Let the first Strict Mode cleanup cancel its scheduled run before opening a stream.
+    const timer = window.setTimeout(() => {
       autoStarted.current = true;
-      const req = { ...baseRequest({ type: "muse" }), style_mix: styleCard?.mix ?? styleMix };
-      start(req, "我的风格名片");
-    }
-  }, [params, baseRequest, start, styleCard, styleMix]);
+      if (source === "practice" && example) {
+        // These are styling studies. The default city forecast could exclude the example itself.
+        start({
+          ...baseRequest({ type: "reference", reference_id: "ref_" + example.photo }),
+          locked_item_ids: example.anchors,
+          weather: undefined,
+        }, "穿搭练习 · " + example.label);
+      } else {
+        const req = { ...baseRequest({ type: "muse" }), style_mix: styleCard?.mix ?? styleMix };
+        start(req, "我的风格名片");
+      }
+    }, 0);
+    return () => window.clearTimeout(timer);
+  }, [source, example, baseRequest, start, styleCard, styleMix]);
 
   useEffect(() => () => abortRef.current?.abort(), []);
 
@@ -138,14 +153,19 @@ function CreatePage() {
     }
   }
 
+  if (!run && source === "practice" && example) {
+    return <p className="px-5 py-12 text-sm" role="status">正在准备参考穿法…</p>;
+  }
+
   if (!run) {
+    const sceneFirst = params.get("source") === "scene" || params.has("scene");
     return (
       <>
-        <PageHeader overline="No.01 — 为我复刻" title="为我复刻" en="Recreate">
+        <PageHeader overline={sceneFirst ? "搭配指南" : "No.01 — 为我复刻"} title={sceneFirst ? "今天去哪儿？" : "为我复刻"} en={sceneFirst ? "Occasion" : "Recreate"}>
           <p className="mt-3 text-[14px] leading-relaxed text-graphite">
-            给一张图或一个场合，拿到稳妥、个性、突破三套搭配。每一套都说明为什么成立，哪一件可以换。
+            {sceneFirst ? "选个场合，看看三套不同的穿法。可以换掉其中一件，比较整套的变化。" : "给一张图或一个场合，拿到稳妥、个性、突破三套搭配。每一套都说明为什么成立，哪一件可以换。"}
           </p>
-          {!onboarded && (
+          {!onboarded && !sceneFirst && (
             <a href="/onboarding?next=/create" className="mt-4 flex items-center justify-between rounded-2xl bg-ink px-4 py-3 text-paper">
               <span className="text-[13px]">先用 30 秒设定风格占比，结果会更像你</span>
               <span className="font-mono text-[11px] opacity-70">GO →</span>
@@ -175,23 +195,25 @@ function CreatePage() {
             </button>
           )}
         </PageHeader>
-        <CreateForm initialRef={params.get("ref")} initialScene={params.get("scene") as Scene | null} onSubmit={onSubmit} busy={false} />
+        <CreateForm sceneFirst={sceneFirst} initialRef={params.get("ref")} initialScene={params.get("scene") as Scene | null} onSubmit={onSubmit} busy={false} />
       </>
     );
   }
 
   const seed = run.request.seed ?? 0;
+  const isPractice = run.request.source.type === "reference" &&
+    !run.request.weather && !!run.request.locked_item_ids?.length;
   return (
     <div className="pb-6">
       <PageHeader
-        overline="No.01 — 为我复刻 · 结果"
+        overline={isPractice ? "穿搭练习 · 不计天气" : run.request.source.type === "scene" ? "按场合搭 · 结果" : "参考搭配 · 结果"}
         title={run.phase === "done" ? "三套，各有分寸" : "正在搭"}
         right={
           <button
             onClick={() => {
               abortRef.current?.abort();
               setRun(null);
-              router.replace("/create", { scroll: false });
+              router.replace(run.request.source.type === "scene" ? "/create?source=scene" : "/create", { scroll: false });
             }}
             className="text-[13px] text-graphite underline-offset-4 hover:underline"
           >
